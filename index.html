@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="York TV" />
+  <title>York TV — 台灣／4GTV 線上直播</title>
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.15/dist/hls.min.js"></script>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --surface: #141923;
+      --surface-2: #1c2331;
+      --border: #273043;
+      --text: #eef2f8;
+      --muted: #8b97ad;
+      --accent: #3b82f6;
+      --accent-soft: rgba(59, 130, 246, 0.16);
+      --danger: #ef4444;
+      --ok: #22c55e;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0; padding: 0;
+      background: var(--bg); color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      height: 100%;
+    }
+    .app {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      padding-top: env(safe-area-inset-top);
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 10px 14px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      display: flex; align-items: center; gap: 8px;
+      font-weight: 700; font-size: 16px; letter-spacing: 0.3px;
+    }
+    .brand .dot {
+      width: 9px; height: 9px; border-radius: 50%; background: var(--ok);
+      box-shadow: 0 0 8px var(--ok);
+    }
+    .header-actions { display: flex; gap: 8px; }
+    .btn {
+      background: var(--surface-2); color: var(--text);
+      border: 1px solid var(--border); border-radius: 8px;
+      padding: 6px 10px; font-size: 12px; cursor: pointer;
+    }
+    .btn:active { opacity: 0.75; }
+    .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+    .layout {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      min-height: 0;
+    }
+    .player-wrap {
+      position: sticky; top: 0; z-index: 20;
+      background: #000;
+      border-bottom: 1px solid var(--border);
+    }
+    .video-box {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      max-height: 55vh;
+      background: #000;
+    }
+    video {
+      width: 100%; height: 100%;
+      background: #000;
+      display: block;
+    }
+    .now-playing {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 10px;
+      padding: 8px 14px;
+      background: var(--surface);
+      font-size: 13px;
+    }
+    .now-title {
+      font-weight: 600;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .status {
+      font-size: 12px; color: var(--muted); white-space: nowrap;
+    }
+    .status.live { color: var(--ok); }
+    .status.err { color: var(--danger); }
+
+    .sidebar {
+      display: flex; flex-direction: column; flex: 1;
+      padding: 10px 12px 24px;
+      gap: 10px;
+    }
+    .controls {
+      display: flex; gap: 8px; align-items: center;
+    }
+    .search {
+      flex: 1;
+      background: var(--surface); color: var(--text);
+      border: 1px solid var(--border); border-radius: 10px;
+      padding: 9px 12px; font-size: 14px; outline: none;
+    }
+    .search:focus { border-color: var(--accent); }
+
+    .tabs {
+      display: flex; gap: 6px;
+      overflow-x: auto; padding-bottom: 2px;
+      scrollbar-width: none;
+    }
+    .tabs::-webkit-scrollbar { display: none; }
+    .tab {
+      flex: 0 0 auto;
+      padding: 6px 12px; border-radius: 999px;
+      font-size: 13px; color: var(--muted);
+      background: var(--surface); border: 1px solid var(--border);
+      cursor: pointer;
+    }
+    .tab.active {
+      background: var(--accent); color: #fff; border-color: var(--accent);
+      font-weight: 600;
+    }
+
+    .channels {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 8px;
+    }
+    .card {
+      display: flex; align-items: center; gap: 9px;
+      padding: 9px 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+      min-width: 0;
+    }
+    .card:hover { border-color: #3e4d69; }
+    .card.active {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+    .logo {
+      width: 34px; height: 34px; border-radius: 7px;
+      background: var(--surface-2);
+      object-fit: contain; flex: 0 0 34px;
+      padding: 2px;
+    }
+    .logo-fallback {
+      width: 34px; height: 34px; border-radius: 7px;
+      background: var(--surface-2); color: var(--muted);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 13px; font-weight: 700; flex: 0 0 34px;
+    }
+    .meta { flex: 1; min-width: 0; }
+    .cname {
+      font-size: 13.5px; font-weight: 600;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .cgroup {
+      font-size: 11px; color: var(--muted); margin-top: 2px;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .fav-btn {
+      background: none; border: none; color: var(--muted);
+      font-size: 16px; cursor: pointer; padding: 2px 4px;
+    }
+    .fav-btn.on { color: #f59e0b; }
+
+    .modal-bg {
+      position: fixed; inset: 0; z-index: 50;
+      background: rgba(0,0,0,0.7);
+      display: none; align-items: center; justify-content: center;
+      padding: 16px;
+    }
+    .modal-bg.open { display: flex; }
+    .modal {
+      width: 100%; max-width: 460px;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 16px;
+    }
+    .modal h3 { margin: 0 0 10px; font-size: 16px; }
+    .link-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 8px 10px; margin-bottom: 8px;
+      background: var(--surface-2); border-radius: 8px; font-size: 13px;
+    }
+    .link-row span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+    @media (min-width: 900px) {
+      .layout { flex-direction: row; height: calc(100vh - 49px); }
+      .player-wrap {
+        position: static; flex: 1;
+        display: flex; flex-direction: column;
+        border-bottom: none; border-right: 1px solid var(--border);
+      }
+      .video-box { flex: 1; max-height: none; aspect-ratio: auto; }
+      .sidebar { width: 390px; flex: 0 0 390px; overflow-y: auto; }
+      .channels { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="brand"><span class="dot"></span>York TV 線上直播</div>
+      <div class="header-actions">
+        <button class="btn" id="toggleHttpBtn" title="切換是否顯示僅 HTTP 的頻道">僅看網頁可播</button>
+        <button class="btn primary" id="openSubBtn">XPTV 訂閱</button>
+      </div>
+    </header>
+
+    <div class="layout">
+      <div class="player-wrap">
+        <div class="video-box">
+          <video id="video" controls playsinline webkit-playsinline preload="auto"></video>
+        </div>
+        <div class="now-playing">
+          <div class="now-title" id="nowTitle">請從下方選擇一個頻道開始播放</div>
+          <div class="status" id="statusText">待機中</div>
+        </div>
+      </div>
+
+      <div class="sidebar">
+        <div class="controls">
+          <input class="search" id="searchInput" type="search" placeholder="搜尋頻道名稱（如：博斯、中視、龍華）..." />
+        </div>
+        <div class="tabs" id="groupTabs"></div>
+        <div class="channels" id="channelList"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-bg" id="subModal">
+    <div class="modal">
+      <h3>XPTV 訂閱短網址（點擊複製）</h3>
+      <div class="link-row">
+        <span>點播：一般影視／動漫／短劇</span>
+        <button class="btn primary" onclick="copyText('https://tinyurl.com/29hq7uhh', this)">複製</button>
+      </div>
+      <div class="link-row">
+        <span>點播：成人源獨立版</span>
+        <button class="btn primary" onclick="copyText('https://tinyurl.com/23desbwm', this)">複製</button>
+      </div>
+      <div class="link-row">
+        <span>直播 M3U（給 APTV / VLC）</span>
+        <button class="btn primary" onclick="copyText('https://tinyurl.com/29yuqeoj', this)">複製</button>
+      </div>
+      <div style="text-align:right; margin-top:12px;">
+        <button class="btn" id="closeSubBtn">關閉</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const video = document.getElementById('video');
+    const nowTitle = document.getElementById('nowTitle');
+    const statusText = document.getElementById('statusText');
+    const groupTabs = document.getElementById('groupTabs');
+    const channelList = document.getElementById('channelList');
+    const searchInput = document.getElementById('searchInput');
+    const toggleHttpBtn = document.getElementById('toggleHttpBtn');
+
+    let allChannels = [];
+    let currentGroup = '全部';
+    let currentUrl = '';
+    let showHttpOnly = false;
+    let hls = null;
+    let favs = new Set(JSON.parse(localStorage.getItem('york_tv_favs') || '[]'));
+
+    function setStatus(msg, cls = '') {
+      statusText.textContent = msg;
+      statusText.className = 'status ' + cls;
+    }
+
+    function copyText(text, btn) {
+      navigator.clipboard.writeText(text).then(() => {
+        const old = btn.textContent;
+        btn.textContent = '已複製';
+        setTimeout(() => btn.textContent = old, 1400);
+      });
+    }
+
+    function playChannel(ch) {
+      if (!ch.https_ok) {
+        if (confirm(`「${ch.name}」僅支援 HTTP，iPhone 網頁安全限制會封鎖播放。\n\n要複製連結給 VLC / APTV 播放嗎？`)) {
+          navigator.clipboard.writeText(ch.url);
+          setStatus('已複製連結', '');
+        }
+        return;
+      }
+      currentUrl = ch.url;
+      nowTitle.textContent = `${ch.name}  ·  ${ch.group}`;
+      setStatus('連線載入中...', '');
+      renderChannels();
+
+      if (hls) { hls.destroy(); hls = null; }
+
+      // iOS Safari 原生支援 HLS（最穩定、支援子母畫面與全螢幕）
+      if (video.canPlayType('application/vnd.apple.mpegurl')) {
+        video.src = ch.url;
+        video.play().then(() => setStatus('播放中', 'live')).catch(() => setStatus('請點擊播放器按鈕開始', ''));
+      } else if (window.Hls && Hls.isSupported()) {
+        hls = new Hls({ maxBufferLength: 20, enableWorker: true });
+        hls.loadSource(ch.url);
+        hls.attachMedia(video);
+        hls.on(Hls.Events.MANIFEST_PARSED, () => {
+          video.play().then(() => setStatus('播放中', 'live')).catch(() => setStatus('請點擊播放', ''));
+        });
+        hls.on(Hls.Events.ERROR, (_, data) => {
+          if (data.fatal) setStatus('連線失敗，請切換其他頻道', 'err');
+        });
+      } else {
+        video.src = ch.url;
+        video.play().catch(() => {});
+      }
+    }
+
+    video.addEventListener('playing', () => setStatus('播放中', 'live'));
+    video.addEventListener('waiting', () => setStatus('緩衝中...', ''));
+    video.addEventListener('error', () => setStatus('無法播放此頻道', 'err'));
+
+    function getVisibleChannels() {
+      const q = searchInput.value.trim().toLowerCase();
+      return allChannels.filter(ch => {
+        if (!showHttpOnly && !ch.https_ok) return false;
+        if (currentGroup === '★ 收藏' && !favs.has(ch.url)) return false;
+        if (currentGroup !== '全部' && currentGroup !== '★ 收藏' && ch.group !== currentGroup) return false;
+        if (q && !ch.name.toLowerCase().includes(q) && !ch.group.toLowerCase().includes(q)) return false;
+        return true;
+      });
+    }
+
+    function renderTabs() {
+      const base = allChannels.filter(ch => showHttpOnly || ch.https_ok);
+      const groups = ['全部', '★ 收藏', ...Array.from(new Set(base.map(c => c.group)))];
+      groupTabs.innerHTML = '';
+      groups.forEach(g => {
+        const btn = document.createElement('button');
+        btn.className = 'tab' + (g === currentGroup ? ' active' : '');
+        btn.textContent = g;
+        btn.onclick = () => { currentGroup = g; renderTabs(); renderChannels(); };
+        groupTabs.appendChild(btn);
+      });
+    }
+
+    function renderChannels() {
+      const list = getVisibleChannels();
+      channelList.innerHTML = '';
+      if (!list.length) {
+        channelList.innerHTML = '<div style="color:var(--muted);padding:20px;font-size:13px;">找不到符合條件的頻道</div>';
+        return;
+      }
+      list.forEach(ch => {
+        const card = document.createElement('div');
+        card.className = 'card' + (ch.url === currentUrl ? ' active' : '');
+        card.onclick = () => playChannel(ch);
+
+        if (ch.logo) {
+          const img = document.createElement('img');
+          img.className = 'logo';
+          img.src = ch.logo;
+          img.loading = 'lazy';
+          img.onerror = () => { img.replaceWith(makeFallback(ch.name)); };
+          card.appendChild(img);
+        } else {
+          card.appendChild(makeFallback(ch.name));
+        }
+
+        const meta = document.createElement('div');
+        meta.className = 'meta';
+        meta.innerHTML = `<div class="cname">${escapeHtml(ch.name)}</div><div class="cgroup">${escapeHtml(ch.group)}${ch.https_ok ? '' : ' · 僅外部App'}</div>`;
+        card.appendChild(meta);
+
+        const fav = document.createElement('button');
+        fav.className = 'fav-btn' + (favs.has(ch.url) ? ' on' : '');
+        fav.textContent = favs.has(ch.url) ? '★' : '☆';
+        fav.onclick = (e) => {
+          e.stopPropagation();
+          if (favs.has(ch.url)) favs.delete(ch.url); else favs.add(ch.url);
+          localStorage.setItem('york_tv_favs', JSON.stringify([...favs]));
+          renderChannels();
+        };
+        card.appendChild(fav);
+
+        channelList.appendChild(card);
+      });
+    }
+
+    function makeFallback(name) {
+      const d = document.createElement('div');
+      d.className = 'logo-fallback';
+      d.textContent = (name || 'TV').slice(0, 2);
+      return d;
+    }
+
+    function escapeHtml(s) {
+      return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    }
+
+    searchInput.addEventListener('input', renderChannels);
+    toggleHttpBtn.onclick = () => {
+      showHttpOnly = !showHttpOnly;
+      toggleHttpBtn.textContent = showHttpOnly ? '顯示全部(含HTTP)' : '僅看網頁可播';
+      renderTabs();
+      renderChannels();
+    };
+
+    const modal = document.getElementById('subModal');
+    document.getElementById('openSubBtn').onclick = () => modal.classList.add('open');
+    document.getElementById('closeSubBtn').onclick = () => modal.classList.remove('open');
+    modal.onclick = (e) => { if (e.target === modal) modal.classList.remove('open'); };
+
+    fetch('./live_web_channels.json?t=' + Date.now())
+      .then(r => r.json())
+      .then(data => {
+        allChannels = data;
+        renderTabs();
+        renderChannels();
+        setStatus(`已載入 ${data.filter(x => x.https_ok).length} 個網頁可播頻道`, 'live');
+      })
+      .catch(() => setStatus('載入頻道清單失敗', 'err'));
+  </script>
+</body>
+</html>

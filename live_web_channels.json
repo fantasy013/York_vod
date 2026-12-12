@@ -1,0 +1,632 @@
+[
+  {
+    "group": "体育",
+    "logo": "https://logo.doube.eu.org/GINXEsportsTV.png",
+    "name": "GINXEsportsTV",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv053",
+    "https_ok": true
+  },
+  {
+    "group": "体育",
+    "logo": "https://logo.doube.eu.org/博斯无限1.png",
+    "name": "博斯无限1",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn10",
+    "https_ok": true
+  },
+  {
+    "group": "体育",
+    "logo": "https://logo.doube.eu.org/博斯无限2.png",
+    "name": "博斯无限2",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn13",
+    "https_ok": true
+  },
+  {
+    "group": "体育",
+    "logo": "https://logo.doube.eu.org/博斯网球1.png",
+    "name": "博斯网球1",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn09",
+    "https_ok": true
+  },
+  {
+    "group": "体育",
+    "logo": "https://logo.doube.eu.org/博斯运动1.png",
+    "name": "博斯运动1",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn07",
+    "https_ok": true
+  },
+  {
+    "group": "体育",
+    "logo": "https://logo.doube.eu.org/博斯运动2.png",
+    "name": "博斯运动2",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn08",
+    "https_ok": true
+  },
+  {
+    "group": "体育",
+    "logo": "https://logo.doube.eu.org/博斯高球1.png",
+    "name": "博斯高球1",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn05",
+    "https_ok": true
+  },
+  {
+    "group": "体育",
+    "logo": "https://logo.doube.eu.org/博斯高球2.png",
+    "name": "博斯高球2",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn06",
+    "https_ok": true
+  },
+  {
+    "group": "体育",
+    "logo": "https://logo.doube.eu.org/博斯魅力.png",
+    "name": "博斯魅力",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn04",
+    "https_ok": true
+  },
+  {
+    "group": "体育",
+    "logo": "https://logo.doube.eu.org/时尚运动X.png",
+    "name": "时尚运动X",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv014",
+    "https_ok": true
+  },
+  {
+    "group": "体育",
+    "logo": "https://logo.doube.eu.org/智林体育台.png",
+    "name": "智林体育台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv101",
+    "https_ok": true
+  },
+  {
+    "group": "台灣頻道",
+    "logo": "",
+    "name": "CCTV4-中央衛視",
+    "url": "http://123.51.231.132:8569/http/192.168.1.9:8078/hls/42/80/cctv4.m3u8",
+    "https_ok": false
+  },
+  {
+    "group": "台灣頻道",
+    "logo": "",
+    "name": "中天娛樂台",
+    "url": "http://61.221.215.25:8800/hls/47/index.m3u8",
+    "https_ok": false
+  },
+  {
+    "group": "台灣頻道",
+    "logo": "",
+    "name": "中視",
+    "url": "http://211.23.95.147:18881/live/dtv1_h265.ts",
+    "https_ok": false
+  },
+  {
+    "group": "台灣頻道",
+    "logo": "",
+    "name": "人間衛視",
+    "url": "http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8",
+    "https_ok": false
+  },
+  {
+    "group": "台灣頻道",
+    "logo": "",
+    "name": "人間衛視",
+    "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8",
+    "https_ok": true
+  },
+  {
+    "group": "台灣頻道",
+    "logo": "",
+    "name": "公視兒少台",
+    "url": "http://211.23.95.147:18881/live/dtv11_h265.ts",
+    "https_ok": false
+  },
+  {
+    "group": "台灣頻道",
+    "logo": "",
+    "name": "原住民電視台",
+    "url": "http://211.23.95.147:18881/live/dtv13_h265.ts",
+    "https_ok": false
+  },
+  {
+    "group": "台灣頻道",
+    "logo": "",
+    "name": "台視",
+    "url": "http://211.23.95.147:18881/live/dtv14_h265.ts",
+    "https_ok": false
+  },
+  {
+    "group": "台灣頻道",
+    "logo": "",
+    "name": "國會頻道1台",
+    "url": "http://61.58.60.230:9319/live/123.m3u8",
+    "https_ok": false
+  },
+  {
+    "group": "台灣頻道",
+    "logo": "",
+    "name": "國會頻道2台",
+    "url": "http://61.58.60.230:9319/live/124.m3u8",
+    "https_ok": false
+  },
+  {
+    "group": "台灣頻道",
+    "logo": "",
+    "name": "民視",
+    "url": "http://211.23.95.147:18881/live/dtv7_h265.ts",
+    "https_ok": false
+  },
+  {
+    "group": "台灣頻道",
+    "logo": "",
+    "name": "緯來精采台",
+    "url": "http://61.221.215.25:8800/hls/48/index.m3u8",
+    "https_ok": false
+  },
+  {
+    "group": "台灣頻道",
+    "logo": "",
+    "name": "超視HD",
+    "url": "http://123.51.231.132:8525/http/192.168.1.9:8081/hls/64/806/ch14.m3u8",
+    "https_ok": false
+  },
+  {
+    "group": "台灣頻道",
+    "logo": "",
+    "name": "鳯凰衛視資訊",
+    "url": "http://123.51.231.132:8576/http/192.168.1.9:8078/hls/20/80/phoenixif.m3u8",
+    "https_ok": false
+  },
+  {
+    "group": "少儿",
+    "logo": "https://logo.doube.eu.org/靖天卡通台.png",
+    "name": "靖天卡通台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv044",
+    "https_ok": true
+  },
+  {
+    "group": "少儿",
+    "logo": "https://logo.doube.eu.org/靖洋卡通台.png",
+    "name": "靖洋卡通台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv057",
+    "https_ok": true
+  },
+  {
+    "group": "少儿",
+    "logo": "https://logo.doube.eu.org/龙华卡通台.png",
+    "name": "龙华卡通台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn01",
+    "https_ok": true
+  },
+  {
+    "group": "戏剧",
+    "logo": "https://logo.doube.eu.org/中视经典台.png",
+    "name": "中视经典台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv080",
+    "https_ok": true
+  },
+  {
+    "group": "戏剧",
+    "logo": "https://logo.doube.eu.org/公视戏剧.png",
+    "name": "公视戏剧",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv042",
+    "https_ok": true
+  },
+  {
+    "group": "戏剧",
+    "logo": "https://logo.doube.eu.org/台湾戏剧台.png",
+    "name": "台湾戏剧台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn22",
+    "https_ok": true
+  },
+  {
+    "group": "戏剧",
+    "logo": "https://logo.doube.eu.org/靖天戏剧台.png",
+    "name": "靖天戏剧台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv058",
+    "https_ok": true
+  },
+  {
+    "group": "戏剧",
+    "logo": "https://logo.doube.eu.org/靖洋戏剧台.png",
+    "name": "靖洋戏剧台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv045",
+    "https_ok": true
+  },
+  {
+    "group": "戏剧",
+    "logo": "https://logo.doube.eu.org/龙华偶像台.png",
+    "name": "龙华偶像台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn12",
+    "https_ok": true
+  },
+  {
+    "group": "戏剧",
+    "logo": "https://logo.doube.eu.org/龙华戏剧台.png",
+    "name": "龙华戏剧台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn18",
+    "https_ok": true
+  },
+  {
+    "group": "戏剧",
+    "logo": "https://logo.doube.eu.org/龙华日韩台.png",
+    "name": "龙华日韩台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn11",
+    "https_ok": true
+  },
+  {
+    "group": "戏剧",
+    "logo": "https://logo.doube.eu.org/龙华经典台.png",
+    "name": "龙华经典台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn21",
+    "https_ok": true
+  },
+  {
+    "group": "教育",
+    "logo": "https://logo.doube.eu.org/Smart知识台.png",
+    "name": "Smart知识台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn19",
+    "https_ok": true
+  },
+  {
+    "group": "新闻",
+    "logo": "https://logo.doube.eu.org/东森新闻台.png",
+    "name": "东森新闻台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv152",
+    "https_ok": true
+  },
+  {
+    "group": "新闻",
+    "logo": "https://logo.doube.eu.org/中天新闻.png",
+    "name": "中天新闻",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv009",
+    "https_ok": true
+  },
+  {
+    "group": "新闻",
+    "logo": "https://logo.doube.eu.org/中视新闻台.png",
+    "name": "中视新闻台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv074",
+    "https_ok": true
+  },
+  {
+    "group": "新闻",
+    "logo": "https://logo.doube.eu.org/华视新闻.png",
+    "name": "华视新闻",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv052",
+    "https_ok": true
+  },
+  {
+    "group": "新闻",
+    "logo": "https://logo.doube.eu.org/台视新闻台.png",
+    "name": "台视新闻台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv051",
+    "https_ok": true
+  },
+  {
+    "group": "新闻",
+    "logo": "https://logo.doube.eu.org/寰宇新闻台.png",
+    "name": "寰宇新闻台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn14",
+    "https_ok": true
+  },
+  {
+    "group": "新闻",
+    "logo": "https://logo.doube.eu.org/寰宇新闻台湾台.png",
+    "name": "寰宇新闻台湾台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv156",
+    "https_ok": true
+  },
+  {
+    "group": "新闻",
+    "logo": "https://logo.doube.eu.org/民视新闻台.png",
+    "name": "民视新闻台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-ftv13",
+    "https_ok": true
+  },
+  {
+    "group": "新闻",
+    "logo": "https://logo.doube.eu.org/镜电视新闻台.png",
+    "name": "镜电视新闻台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv075",
+    "https_ok": true
+  },
+  {
+    "group": "新闻",
+    "logo": "https://logo.doube.eu.org/非凡新闻.png",
+    "name": "非凡新闻",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv010",
+    "https_ok": true
+  },
+  {
+    "group": "旅游",
+    "logo": "https://logo.doube.eu.org/亚洲旅游台.png",
+    "name": "亚洲旅游台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv076",
+    "https_ok": true
+  },
+  {
+    "group": "旅游",
+    "logo": "https://logo.doube.eu.org/民视旅游台.png",
+    "name": "民视旅游台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-ftv07",
+    "https_ok": true
+  },
+  {
+    "group": "电影",
+    "logo": "https://logo.doube.eu.org/amc电影台.png",
+    "name": "amc电影台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv017",
+    "https_ok": true
+  },
+  {
+    "group": "电影",
+    "logo": "https://logo.doube.eu.org/影迷数位电影台.png",
+    "name": "影迷数位电影台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv011",
+    "https_ok": true
+  },
+  {
+    "group": "电影",
+    "logo": "https://logo.doube.eu.org/民视影剧台.png",
+    "name": "民视影剧台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-ftv09",
+    "https_ok": true
+  },
+  {
+    "group": "电影",
+    "logo": "https://logo.doube.eu.org/采昌影剧台.png",
+    "name": "采昌影剧台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv049",
+    "https_ok": true
+  },
+  {
+    "group": "电影",
+    "logo": "https://logo.doube.eu.org/靖天映画.png",
+    "name": "靖天映画",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv055",
+    "https_ok": true
+  },
+  {
+    "group": "电影",
+    "logo": "https://logo.doube.eu.org/靖天电影台.png",
+    "name": "靖天电影台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv061",
+    "https_ok": true
+  },
+  {
+    "group": "电影",
+    "logo": "https://logo.doube.eu.org/龙华洋片台.png",
+    "name": "龙华洋片台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn02",
+    "https_ok": true
+  },
+  {
+    "group": "电影",
+    "logo": "https://logo.doube.eu.org/龙华电影台.png",
+    "name": "龙华电影台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn03",
+    "https_ok": true
+  },
+  {
+    "group": "纪录",
+    "logo": "https://logo.doube.eu.org/Globetrotter.png",
+    "name": "Globetrotter",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv016",
+    "https_ok": true
+  },
+  {
+    "group": "纪录",
+    "logo": "https://logo.doube.eu.org/视纳华仁纪实.png",
+    "name": "视纳华仁纪实",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv013",
+    "https_ok": true
+  },
+  {
+    "group": "纪录",
+    "logo": "https://logo.doube.eu.org/达文西频道.png",
+    "name": "达文西频道",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv018",
+    "https_ok": true
+  },
+  {
+    "group": "综合",
+    "logo": "https://logo.doube.eu.org/ARIRANG.png",
+    "name": "ARIRANG",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv079",
+    "https_ok": true
+  },
+  {
+    "group": "综合",
+    "logo": "https://logo.doube.eu.org/ELTV生活英语台.png",
+    "name": "ELTV生活英语台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn20",
+    "https_ok": true
+  },
+  {
+    "group": "综合",
+    "logo": "https://logo.doube.eu.org/中天亚洲.png",
+    "name": "中天亚洲",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv109",
+    "https_ok": true
+  },
+  {
+    "group": "综合",
+    "logo": "https://logo.doube.eu.org/中视.png",
+    "name": "中视",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv040",
+    "https_ok": true
+  },
+  {
+    "group": "综合",
+    "logo": "https://logo.doube.eu.org/华视.png",
+    "name": "华视",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv041",
+    "https_ok": true
+  },
+  {
+    "group": "综合",
+    "logo": "https://logo.doube.eu.org/台视.png",
+    "name": "台视",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv066",
+    "https_ok": true
+  },
+  {
+    "group": "综合",
+    "logo": "https://logo.doube.eu.org/国会频道1.png",
+    "name": "国会频道1",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv084",
+    "https_ok": true
+  },
+  {
+    "group": "综合",
+    "logo": "https://logo.doube.eu.org/国会频道2.png",
+    "name": "国会频道2",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv085",
+    "https_ok": true
+  },
+  {
+    "group": "综合",
+    "logo": "https://logo.doube.eu.org/好消息1.png",
+    "name": "好消息1",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-ftv16",
+    "https_ok": true
+  },
+  {
+    "group": "综合",
+    "logo": "https://logo.doube.eu.org/好消息2.png",
+    "name": "好消息2",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-ftv17",
+    "https_ok": true
+  },
+  {
+    "group": "综合",
+    "logo": "https://logo.doube.eu.org/客家电视台.png",
+    "name": "客家电视台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv043",
+    "https_ok": true
+  },
+  {
+    "group": "综合",
+    "logo": "https://logo.doube.eu.org/民视.png",
+    "name": "民视",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv155",
+    "https_ok": true
+  },
+  {
+    "group": "综合",
+    "logo": "https://logo.doube.eu.org/民视.png",
+    "name": "民视",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv002",
+    "https_ok": true
+  },
+  {
+    "group": "综合",
+    "logo": "https://logo.doube.eu.org/民视台湾台.png",
+    "name": "民视台湾台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv001",
+    "https_ok": true
+  },
+  {
+    "group": "综合",
+    "logo": "https://logo.doube.eu.org/民视第一台.png",
+    "name": "民视第一台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv003",
+    "https_ok": true
+  },
+  {
+    "group": "综合",
+    "logo": "https://logo.doube.eu.org/靖天综合台.png",
+    "name": "靖天综合台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv046",
+    "https_ok": true
+  },
+  {
+    "group": "综合",
+    "logo": "https://logo.doube.eu.org/靖天资讯台.png",
+    "name": "靖天资讯台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv065",
+    "https_ok": true
+  },
+  {
+    "group": "综艺",
+    "logo": "https://logo.doube.eu.org/ELTV娱乐.png",
+    "name": "ELTV娱乐",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv070",
+    "https_ok": true
+  },
+  {
+    "group": "综艺",
+    "logo": "https://logo.doube.eu.org/中视菁采台.png",
+    "name": "中视菁采台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv064",
+    "https_ok": true
+  },
+  {
+    "group": "综艺",
+    "logo": "https://logo.doube.eu.org/八大精彩.png",
+    "name": "八大精彩",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv034",
+    "https_ok": true
+  },
+  {
+    "group": "综艺",
+    "logo": "https://logo.doube.eu.org/八大综艺.png",
+    "name": "八大综艺",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv039",
+    "https_ok": true
+  },
+  {
+    "group": "综艺",
+    "logo": "https://logo.doube.eu.org/民视综艺台.png",
+    "name": "民视综艺台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv004",
+    "https_ok": true
+  },
+  {
+    "group": "综艺",
+    "logo": "https://logo.doube.eu.org/猪哥亮歌厅秀.png",
+    "name": "猪哥亮歌厅秀",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv006",
+    "https_ok": true
+  },
+  {
+    "group": "综艺",
+    "logo": "https://logo.doube.eu.org/靖天欢乐台.png",
+    "name": "靖天欢乐台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv054",
+    "https_ok": true
+  },
+  {
+    "group": "综艺",
+    "logo": "https://logo.doube.eu.org/靖天育乐台.png",
+    "name": "靖天育乐台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv062",
+    "https_ok": true
+  },
+  {
+    "group": "财经",
+    "logo": "https://logo.doube.eu.org/东森财经新闻台.png",
+    "name": "东森财经新闻台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv153",
+    "https_ok": true
+  },
+  {
+    "group": "财经",
+    "logo": "https://logo.doube.eu.org/台视财经台.png",
+    "name": "台视财经台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv056",
+    "https_ok": true
+  },
+  {
+    "group": "财经",
+    "logo": "https://logo.doube.eu.org/第1商业台.png",
+    "name": "第1商业台",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv104",
+    "https_ok": true
+  },
+  {
+    "group": "财经",
+    "logo": "https://logo.doube.eu.org/非凡商业.png",
+    "name": "非凡商业",
+    "url": "https://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv048",
+    "https_ok": true
+  }
+]
