@@ -1,0 +1,16 @@
+{
+  "lives": [
+    {
+      "name": "4GTV+台灣頻道(已測活)",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/fantasy013/York_vod/main/xptv_live_tw_4gtv_alive.m3u",
+      "epg": "https://epg.112114.xyz/pp.xml"
+    },
+    {
+      "name": "台灣港台大陸(備用庫)",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/fantasy013/York_vod/main/xptv_live_tw_hk_cn_all.m3u",
+      "epg": "https://epg.112114.xyz/pp.xml"
+    }
+  ]
+}
