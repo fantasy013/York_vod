@@ -3,560 +3,848 @@
     "group": "台灣頻道",
     "logo": "",
     "name": "人間衛視",
-    "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8",
-    "https_ok": true
+    "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8",
+    "https_ok": true,
+    "proxy": false
   },
   {
-    "group": "🇨🇳卫视频道",
+    "group": "台灣頻道",
     "logo": "",
-    "name": "浙江卫视",
-    "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
-    "https_ok": true
+    "name": "GOOD TV 好消息 1 台",
+    "url": "https://dqhxk7sbp7xog.cloudfront.net/osmflivech1.m3u8",
+    "https_ok": true,
+    "proxy": false
   },
   {
-    "group": "🇭🇰港奥频道",
+    "group": "台灣頻道",
     "logo": "",
-    "name": "耀才财经频道",
-    "url": "https://v3.mediacast.hk/webcast/bshdlive-pc/chunklist_w99771165.m3u8",
-    "https_ok": true
+    "name": "GOOD TV 好消息 2 台",
+    "url": "https://dqhxk7sbp7xog.cloudfront.net/osmflivech2.m3u8",
+    "https_ok": true,
+    "proxy": false
   },
   {
-    "group": "🏨地方频道",
+    "group": "台灣頻道",
     "logo": "",
-    "name": "QQ群809168930",
-    "url": "https://vd3.bdstatic.com/mda-qcp7115v9ma9vtni/default/bd265_cae_roi_v6/1711257703154341697/mda-qcp7115v9ma9vtni.mp4",
-    "https_ok": true
+    "name": "龍華電影",
+    "url": "https://cdn8.123.rr.kg/163189/lhdy",
+    "https_ok": true,
+    "proxy": true
   },
   {
-    "group": "📺短剧系列",
+    "group": "台灣頻道",
     "logo": "",
-    "name": "逆命神医(96集)",
-    "url": "https://vd3.bdstatic.com/mda-peds8afg0055s0nh/720p/h264/1684091269327297304/mda-peds8afg0055s0nh.mp4",
-    "https_ok": true
+    "name": "龍華經典",
+    "url": "https://cdn8.123.rr.kg/163189/lhjd",
+    "https_ok": true,
+    "proxy": true
   },
   {
-    "group": "📺短剧系列",
+    "group": "台灣頻道",
     "logo": "",
-    "name": "满月之下请相爱(100集)",
-    "url": "https://vd3.bdstatic.com/mda-pedkenasrhs239n2/sc/cae_h264/1684169079399702313/mda-pedkenasrhs239n2.mp4",
-    "https_ok": true
+    "name": "龍華偶像",
+    "url": "https://cdn8.123.rr.kg/163189/lhox",
+    "https_ok": true,
+    "proxy": true
   },
   {
-    "group": "📺短剧系列",
+    "group": "台灣頻道",
     "logo": "",
-    "name": "落在生命里的光(100集)",
-    "url": "https://vd3.bdstatic.com/mda-pedgk34za4i2wsk4/720p/h264/1684066802676530455/mda-pedgk34za4i2wsk4.mp4",
-    "https_ok": true
+    "name": "龍華日韓",
+    "url": "https://cdn8.123.rr.kg/163189/lhrh",
+    "https_ok": true,
+    "proxy": true
   },
   {
-    "group": "📺短剧系列",
+    "group": "台灣頻道",
     "logo": "",
-    "name": "老街中的痞子(79集)",
-    "url": "https://vd3.bdstatic.com/mda-pedd0pjr3d230d6a/sc/cae_h264/1684151422563021066/mda-pedd0pjr3d230d6a.mp4",
-    "https_ok": true
+    "name": "龍華戲劇",
+    "url": "https://cdn8.123.rr.kg/163189/lhxj",
+    "https_ok": true,
+    "proxy": true
   },
   {
-    "group": "📺短剧系列",
+    "group": "台灣頻道",
     "logo": "",
-    "name": "绝世龙帅(100集)",
-    "url": "https://vd3.bdstatic.com/mda-pectb75a7wb5zsgu/720p/h264/1684008093774139159/mda-pectb75a7wb5zsgu.mp4",
-    "https_ok": true
+    "name": "龍華洋片",
+    "url": "https://cdn8.123.rr.kg/163189/lhyp",
+    "https_ok": true,
+    "proxy": true
   },
   {
-    "group": "📺短剧系列",
+    "group": "台灣頻道",
     "logo": "",
-    "name": "浪子情仇(81集)",
-    "url": "https://vd3.bdstatic.com/mda-pecpz9ti97u1z825/720p/h264/1683998885326452646/mda-pecpz9ti97u1z825.mp4",
-    "https_ok": true
+    "name": "龍華卡通",
+    "url": "https://cdn8.123.rr.kg/163189/lhkt",
+    "https_ok": true,
+    "proxy": true
   },
   {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "昆仑强者(80集)",
-    "url": "https://vd3.bdstatic.com/mda-peck0hfux97mrc79/720p/h264/1683988862148442153/mda-peck0hfux97mrc79.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "都市药王医仙（61集）",
-    "url": "https://vd4.bdstatic.com/mda-pe9p7t88g3zwkn0w/sc/cae_h264/1683812630561498452/mda-pe9p7t88g3zwkn0w.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "功夫医圣（80集）",
-    "url": "https://vd2.bdstatic.com/mda-pe9qn6dabh5ppc6w/720p/h264/1683740514742579726/mda-pe9qn6dabh5ppc6w.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "九境霸主（113集）",
-    "url": "https://vd2.bdstatic.com/mda-peasdcyvjkdf5nn6/720p/h264/1683833678473112939/mda-peasdcyvjkdf5nn6.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "庄少得罪妻难逃",
-    "url": "https://vd4.bdstatic.com/mda-pidasrh5mj9ikfaf/sc/cae_h264/1694741687600700555/mda-pidasrh5mj9ikfaf.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "公主大人请赎罪",
-    "url": "https://vd4.bdstatic.com/mda-pidaps9q6cr1f6yj/sc/cae_h264/1694741205249538787/mda-pidaps9q6cr1f6yj.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "逆袭1990",
-    "url": "https://vd3.bdstatic.com/mda-pic27fqea6gxshu3/sc/cae_h264/1694576577838370273/mda-pic27fqea6gxshu3.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "总裁老公身边的真假千金",
-    "url": "https://vd4.bdstatic.com/mda-piaru4rz4ea5d3jr/sc/cae_h264/1694527130409630365/mda-piaru4rz4ea5d3jr.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "豪门战尊",
-    "url": "https://vd4.bdstatic.com/mda-pi947rkiaa76hy2m/sc/cae_h264/1694346919481540355/mda-pi947rkiaa76hy2m.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "易容总裁前妻后悔了",
-    "url": "https://vd3.bdstatic.com/mda-pi8hhip3c0gwjs8v/sc/cae_h264/1694291223790904476/mda-pi8hhip3c0gwjs8v.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "顶级豪门太子爷",
-    "url": "https://vd3.bdstatic.com/mda-pi8hhbg56uhtbkxt/sc/cae_h264/1694293569901543683/mda-pi8hhbg56uhtbkxt.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "我的老婆是特工",
-    "url": "https://vd3.bdstatic.com/mda-pi8hginfpu0srhru/720p/h264/1694269051746088241/mda-pi8hginfpu0srhru.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "顾少你的老婆找到了",
-    "url": "https://vd3.bdstatic.com/mda-pi72zwkq28kxci62/sc/cae_h264/1694217756500480165/mda-pi72zwkq28kxci62.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "魔幻手机之重回2003",
-    "url": "https://vd3.bdstatic.com/mda-pi72kjkh3bibqvfc/sc/cae_h264/1694215643936724842/mda-pi72kjkh3bibqvfc.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "离婚后冷爷他知错了",
-    "url": "https://vd3.bdstatic.com/mda-pi6scbgcwrd7r2zr/sc/cae_h264/1694210199261123829/mda-pi6scbgcwrd7r2zr.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "迟来的心动",
-    "url": "https://vd3.bdstatic.com/mda-pi5r0s19mnefdk88/sc/cae_h264/1694074495316287456/mda-pi5r0s19mnefdk88.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "狂飙风暴(88集)",
-    "url": "https://vd4.bdstatic.com/mda-pe9mfch4kg5gyf3s/sc/cae_h264/1683788994589438440/mda-pe9mfch4kg5gyf3s.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "赘婿归来(101集)",
-    "url": "https://vd3.bdstatic.com/mda-pevb0xbdxkqavidi/720p/h264/1685433516028971486/mda-pevb0xbdxkqavidi.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "重生到卖女儿那天",
-    "url": "https://vd4.bdstatic.com/mda-pd58y1bca4eqwdy1/sc/cae_h264/1680765030478096611/mda-pd58y1bca4eqwdy1.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "女老板的反击(100集)",
-    "url": "https://vd2.bdstatic.com/mda-pd63rfuh803uepji/720p/h264/1680837193888969534/mda-pd63rfuh803uepji.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "天骄医婿(102集)",
-    "url": "https://vd4.bdstatic.com/mda-pe7qsxras8c7mpx0/sc/cae_h264/1683613152590699530/mda-pe7qsxras8c7mpx0.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "霸爱为奴(100集)",
-    "url": "https://vd4.bdstatic.com/mda-pe89k65is9xdwqen/sc/cae_h264/1683667911711262079/mda-pe89k65is9xdwqen.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "都市逍遥神医(93集)",
-    "url": "https://vd4.bdstatic.com/mda-pe9f7u2qj8qi7r04/720p/h264/1683716481871424650/mda-pe9f7u2qj8qi7r04.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "桃运无双(105集)",
-    "url": "https://vd3.bdstatic.com/mda-pefd0weush6t8bnx/sc/cae_h264/1684372449915872808/mda-pefd0weush6t8bnx.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "双面狂少(83集)",
-    "url": "https://vd3.bdstatic.com/mda-pefcbtfwri86zgq2/sc/cae_h264/1684371888342144388/mda-pefcbtfwri86zgq2.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "圣王(100集)",
-    "url": "https://vd3.bdstatic.com/mda-peeuh83guh46806g/sc/cae_h264/1684290562908896240/mda-peeuh83guh46806g.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "偏执总裁的追妻路(93集)",
-    "url": "https://vd3.bdstatic.com/mda-peesbtb1ji4i07gy/sc/cae_h264/1684280053431635965/mda-peesbtb1ji4i07gy.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "美女总裁回乡过年(97集)",
-    "url": "https://vd3.bdstatic.com/mda-pedtu8rsvhbj5pdx/sc/cae_h264/1684177990536629531/mda-pedtu8rsvhbj5pdx.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "天龙战神(94集)",
-    "url": "https://vd3.bdstatic.com/mda-pefi3w616b8ujr88/720p/h264/1684243271973602840/mda-pefi3w616b8ujr88.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "仙武帝尊(78集)",
-    "url": "https://vd3.bdstatic.com/mda-pejcehn295ndg53i/720p/h264/1684573445328231835/mda-pejcehn295ndg53i.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "无尽轮回游戏(90集)",
-    "url": "https://vd3.bdstatic.com/mda-pejauu70iv7rhhim/sc/cae_h264/1684756063120101443/mda-pejauu70iv7rhhim.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "五万存款当首富(98集)",
-    "url": "https://vd3.bdstatic.com/mda-peitxirv8yxvmu8y/sc/cae_h264/1684702979466568288/mda-peitxirv8yxvmu8y.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "我在会所当赘婿(96集)",
-    "url": "https://vd3.bdstatic.com/mda-peir5pkh2d6rir68/sc/cae_h264/1684702706339253199/mda-peir5pkh2d6rir68.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "天才萌宝傲娇妻",
-    "url": "https://vd3.bdstatic.com/mda-pg54prq7iief96za/cae_h264/1688647056830051477/mda-pg54prq7iief96za.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "本宫要你好看",
-    "url": "https://vd3.bdstatic.com/mda-pg54pjtymbbskr6x/360p/h264/1688615253650776568/mda-pg54pjtymbbskr6x.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "逍遥阎君",
-    "url": "https://vd3.bdstatic.com/mda-pg54ph80hs9v9urb/360p/h264/1688615178175086103/mda-pg54ph80hs9v9urb.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "📺短剧系列",
-    "logo": "",
-    "name": "总裁夫人竟是全能大佬",
-    "url": "https://vd3.bdstatic.com/mda-pg54p6y22e6qpgve/cae_h264/1688645365941237291/mda-pg54p6y22e6qpgve.mp4",
-    "https_ok": true
-  },
-  {
-    "group": "🛰航拍中国",
-    "logo": "",
-    "name": "航拍中国新疆",
-    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/3ebb32c9a2474758b86d8a98f433c3b3/1200.m3u8",
-    "https_ok": true
-  },
-  {
-    "group": "🛰航拍中国",
-    "logo": "",
-    "name": "航拍中国黑龙江",
-    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/50eb00bbc2e445a18082378a302e93a7/1200.m3u8",
-    "https_ok": true
-  },
-  {
-    "group": "🛰航拍中国",
-    "logo": "",
-    "name": "航拍中国陕西",
-    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/947280ca50144f0c94763ea3d1ec51cc/1200.m3u8",
-    "https_ok": true
-  },
-  {
-    "group": "🛰航拍中国",
-    "logo": "",
-    "name": "航拍中国江西",
-    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/d53b2a618894453a9144fac9b3a1cd2a/1200.m3u8",
-    "https_ok": true
-  },
-  {
-    "group": "🛰航拍中国",
-    "logo": "",
-    "name": "航拍中国上海",
-    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/03395aaae70348a2a80554464bad67f3/1200.m3u8",
-    "https_ok": true
-  },
-  {
-    "group": "🛰航拍中国",
-    "logo": "",
-    "name": "航拍中国四川",
-    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/f22f133aab0b40129360c0c6d6ff0d2d/1200.m3u8",
-    "https_ok": true
-  },
-  {
-    "group": "🛰航拍中国",
-    "logo": "",
-    "name": "航拍中国浙江",
-    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/c40caee6399e45daa7676b9a5e4116d5/1200.m3u8",
-    "https_ok": true
-  },
-  {
-    "group": "🛰航拍中国",
-    "logo": "",
-    "name": "航拍中国甘肃",
-    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/4b79a3079e6f41fe98735763fa200101/1200.m3u8",
-    "https_ok": true
-  },
-  {
-    "group": "🛰航拍中国",
-    "logo": "",
-    "name": "航拍中国广东",
-    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/32074e14c72f449f9c77e247cc886ecc/1200.m3u8",
-    "https_ok": true
-  },
-  {
-    "group": "🛰航拍中国",
-    "logo": "",
-    "name": "航拍中国内蒙古",
-    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/4c76529c9c434b38a9047daa000a7b90/1200.m3u8",
-    "https_ok": true
-  },
-  {
-    "group": "🛰航拍中国",
-    "logo": "",
-    "name": "航拍中国福建",
-    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/be153a817c2e4b1181183d7fd8879e92/1200.m3u8",
-    "https_ok": true
-  },
-  {
-    "group": "🛰航拍中国",
-    "logo": "",
-    "name": "航拍中国江苏",
-    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/64c2db4bb8fc4e0d9b41506556a718cd/1200.m3u8",
-    "https_ok": true
-  },
-  {
-    "group": "🛰航拍中国",
-    "logo": "",
-    "name": "航拍中国云南",
-    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/dc534f3d3730442a8b50334424ec2c78/1200.m3u8",
-    "https_ok": true
-  },
-  {
-    "group": "🛰航拍中国",
-    "logo": "",
-    "name": "航拍中国安徽",
-    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/67c4d1c8265b45898a455f4dbaf17680/1200.m3u8",
-    "https_ok": true
-  },
-  {
-    "group": "🛰航拍中国",
-    "logo": "",
-    "name": "航拍中国贵州",
-    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/73c437874a0c447dbfe6d7467d4a6e64/1200.m3u8",
-    "https_ok": true
-  },
-  {
-    "group": "🛰航拍中国",
-    "logo": "",
-    "name": "航拍中国山东",
-    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/0263fc1d530d4b25bbc9e0ede600c7e4/1200.m3u8",
-    "https_ok": true
-  },
-  {
-    "group": "🛰航拍中国",
-    "logo": "",
-    "name": "航拍中国天律",
-    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/5f03d9f1684241f696b25a19ffc44145/1200.m3u8",
-    "https_ok": true
-  },
-  {
-    "group": "🛰航拍中国",
-    "logo": "",
-    "name": "航拍中国山西",
-    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/4c0d9387b7514640bc9fceee79257be4/1200.m3u8",
-    "https_ok": true
-  },
-  {
-    "group": "🛰航拍中国",
-    "logo": "",
-    "name": "航拍中国吉林",
-    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/ad1e94a68cb440fd98317cc3aa7f4f31/1200.m3u8",
-    "https_ok": true
-  },
-  {
-    "group": "🛰航拍中国",
-    "logo": "",
-    "name": "航拍中国湖南",
-    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/18a8a559464448dbaf60d33913e09aea/1200.m3u8",
-    "https_ok": true
-  },
-  {
-    "group": "🛰航拍中国",
-    "logo": "",
-    "name": "航拍中国宁夏",
-    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/163c971a8ec44f0ba5dd1dc3ddffb8d7/1200.m3u8",
-    "https_ok": true
-  },
-  {
-    "group": "台灣频道",
+    "group": "台灣頻道",
     "logo": "",
     "name": "HBO HD",
     "url": "https://s.vdo.ai/vhs/1.m3u8",
-    "https_ok": true
+    "https_ok": true,
+    "proxy": false
   },
   {
-    "group": "台灣频道",
+    "group": "台灣頻道",
     "logo": "",
-    "name": "HBO signature",
+    "name": "HBO Signature",
     "url": "https://d1k6kax80wecy5.cloudfront.net/RLnAKY/index.m3u8",
-    "https_ok": true
+    "https_ok": true,
+    "proxy": false
   },
   {
-    "group": "台灣频道",
+    "group": "台灣頻道",
     "logo": "",
-    "name": "Animax",
+    "name": "Animax 動漫台",
     "url": "https://d2idp3hzkhjpih.cloudfront.net/out/v1/4b85d9c2bf97413eb0c9fd875599b837/index.m3u8",
-    "https_ok": true
+    "https_ok": true,
+    "proxy": false
   },
   {
-    "group": "超清频道",
+    "group": "台灣頻道",
+    "logo": "",
+    "name": "GoodNews TV",
+    "url": "https://bpgdlwwar3ze-hls-live.wmncdn.net/goodnews/live.stream/playlist.m3u8",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "港澳頻道",
+    "logo": "",
+    "name": "TVB 翡翠台",
+    "url": "https://cdn10.fast.hidns.vip/163189/fct/",
+    "https_ok": true,
+    "proxy": true
+  },
+  {
+    "group": "港澳頻道",
+    "logo": "",
+    "name": "TVB 翡翠台 4K",
+    "url": "http://cdn5.163189.xyz/163189/fct4k",
+    "https_ok": false,
+    "proxy": true
+  },
+  {
+    "group": "港澳頻道",
+    "logo": "",
+    "name": "TVB 明珠台",
+    "url": "http://cdn5.163189.xyz/163189/mzt",
+    "https_ok": false,
+    "proxy": true
+  },
+  {
+    "group": "港澳頻道",
+    "logo": "",
+    "name": "TVB Plus",
+    "url": "http://cdn5.163189.xyz/163189/tvbp",
+    "https_ok": false,
+    "proxy": true
+  },
+  {
+    "group": "港澳頻道",
+    "logo": "",
+    "name": "TVB 無線新聞",
+    "url": "http://cdn5.163189.xyz/163189/wxxw",
+    "https_ok": false,
+    "proxy": true
+  },
+  {
+    "group": "港澳頻道",
+    "logo": "",
+    "name": "TVB 星河",
+    "url": "http://cdn5.163189.xyz/163189/tvbxh2",
+    "https_ok": false,
+    "proxy": true
+  },
+  {
+    "group": "港澳頻道",
+    "logo": "",
+    "name": "ViuTV",
+    "url": "http://cdn5.163189.xyz/163189/viu",
+    "https_ok": false,
+    "proxy": true
+  },
+  {
+    "group": "港澳頻道",
+    "logo": "",
+    "name": "HOY TV",
+    "url": "http://cdn5.163189.xyz/163189/hoy",
+    "https_ok": false,
+    "proxy": true
+  },
+  {
+    "group": "港澳頻道",
+    "logo": "",
+    "name": "RTHK 32",
+    "url": "http://cdn5.163189.xyz/163189/rthk32",
+    "https_ok": false,
+    "proxy": true
+  },
+  {
+    "group": "港澳頻道",
+    "logo": "",
+    "name": "有線新聞台",
+    "url": "http://cm61-10-2-143.hkcable.com.hk/live_freedirect/freehd209_h.live/playlist.m3u8",
+    "https_ok": false,
+    "proxy": true
+  },
+  {
+    "group": "港澳頻道",
+    "logo": "",
+    "name": "鳳凰中文",
+    "url": "http://cdn5.163189.xyz/163189/fhzw",
+    "https_ok": false,
+    "proxy": true
+  },
+  {
+    "group": "港澳頻道",
+    "logo": "",
+    "name": "鳳凰資訊",
+    "url": "http://cdn5.163189.xyz/163189/fhzx",
+    "https_ok": false,
+    "proxy": true
+  },
+  {
+    "group": "港澳頻道",
+    "logo": "",
+    "name": "鳳凰香港",
+    "url": "http://cdn5.163189.xyz/163189/fhhk",
+    "https_ok": false,
+    "proxy": true
+  },
+  {
+    "group": "港澳頻道",
+    "logo": "",
+    "name": "澳門衛視",
+    "url": "https://globallive.tdm.com.mo/ch3/ch3.live/chunklist_w1228316132.m3u8",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "港澳頻道",
+    "logo": "",
+    "name": "澳門資訊",
+    "url": "https://live5.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "港澳頻道",
+    "logo": "",
+    "name": "香港佛陀教育",
+    "url": "https://js1.amtb.cn/liveedge/_definst_/livetv/playlist.m3u8",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "港澳頻道",
+    "logo": "",
+    "name": "耀才財經頻道",
+    "url": "https://v3.mediacast.hk/webcast/bshdlive-pc/chunklist_w99771165.m3u8",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "衛視與電影",
+    "logo": "",
+    "name": "CCTV-6 電影",
+    "url": "https://cdn16.123.rr.kg/163189/cctv6",
+    "https_ok": true,
+    "proxy": true
+  },
+  {
+    "group": "衛視與電影",
+    "logo": "",
+    "name": "浙江衛視",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "衛視與電影",
+    "logo": "",
+    "name": "內蒙古衛視",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "逆命神医(96集)",
+    "url": "https://vd3.bdstatic.com/mda-peds8afg0055s0nh/720p/h264/1684091269327297304/mda-peds8afg0055s0nh.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "满月之下请相爱(100集)",
+    "url": "https://vd3.bdstatic.com/mda-pedkenasrhs239n2/sc/cae_h264/1684169079399702313/mda-pedkenasrhs239n2.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "落在生命里的光(100集)",
+    "url": "https://vd3.bdstatic.com/mda-pedgk34za4i2wsk4/720p/h264/1684066802676530455/mda-pedgk34za4i2wsk4.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "老街中的痞子(79集)",
+    "url": "https://vd3.bdstatic.com/mda-pedd0pjr3d230d6a/sc/cae_h264/1684151422563021066/mda-pedd0pjr3d230d6a.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "绝世龙帅(100集)",
+    "url": "https://vd3.bdstatic.com/mda-pectb75a7wb5zsgu/720p/h264/1684008093774139159/mda-pectb75a7wb5zsgu.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "浪子情仇(81集)",
+    "url": "https://vd3.bdstatic.com/mda-pecpz9ti97u1z825/720p/h264/1683998885326452646/mda-pecpz9ti97u1z825.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "昆仑强者(80集)",
+    "url": "https://vd3.bdstatic.com/mda-peck0hfux97mrc79/720p/h264/1683988862148442153/mda-peck0hfux97mrc79.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "都市药王医仙（61集）",
+    "url": "https://vd4.bdstatic.com/mda-pe9p7t88g3zwkn0w/sc/cae_h264/1683812630561498452/mda-pe9p7t88g3zwkn0w.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "功夫医圣（80集）",
+    "url": "https://vd2.bdstatic.com/mda-pe9qn6dabh5ppc6w/720p/h264/1683740514742579726/mda-pe9qn6dabh5ppc6w.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "九境霸主（113集）",
+    "url": "https://vd2.bdstatic.com/mda-peasdcyvjkdf5nn6/720p/h264/1683833678473112939/mda-peasdcyvjkdf5nn6.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "庄少得罪妻难逃",
+    "url": "https://vd4.bdstatic.com/mda-pidasrh5mj9ikfaf/sc/cae_h264/1694741687600700555/mda-pidasrh5mj9ikfaf.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "公主大人请赎罪",
+    "url": "https://vd4.bdstatic.com/mda-pidaps9q6cr1f6yj/sc/cae_h264/1694741205249538787/mda-pidaps9q6cr1f6yj.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "逆袭1990",
+    "url": "https://vd3.bdstatic.com/mda-pic27fqea6gxshu3/sc/cae_h264/1694576577838370273/mda-pic27fqea6gxshu3.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "总裁老公身边的真假千金",
+    "url": "https://vd4.bdstatic.com/mda-piaru4rz4ea5d3jr/sc/cae_h264/1694527130409630365/mda-piaru4rz4ea5d3jr.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "豪门战尊",
+    "url": "https://vd4.bdstatic.com/mda-pi947rkiaa76hy2m/sc/cae_h264/1694346919481540355/mda-pi947rkiaa76hy2m.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "易容总裁前妻后悔了",
+    "url": "https://vd3.bdstatic.com/mda-pi8hhip3c0gwjs8v/sc/cae_h264/1694291223790904476/mda-pi8hhip3c0gwjs8v.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "顶级豪门太子爷",
+    "url": "https://vd3.bdstatic.com/mda-pi8hhbg56uhtbkxt/sc/cae_h264/1694293569901543683/mda-pi8hhbg56uhtbkxt.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "我的老婆是特工",
+    "url": "https://vd3.bdstatic.com/mda-pi8hginfpu0srhru/720p/h264/1694269051746088241/mda-pi8hginfpu0srhru.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "顾少你的老婆找到了",
+    "url": "https://vd3.bdstatic.com/mda-pi72zwkq28kxci62/sc/cae_h264/1694217756500480165/mda-pi72zwkq28kxci62.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "魔幻手机之重回2003",
+    "url": "https://vd3.bdstatic.com/mda-pi72kjkh3bibqvfc/sc/cae_h264/1694215643936724842/mda-pi72kjkh3bibqvfc.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "离婚后冷爷他知错了",
+    "url": "https://vd3.bdstatic.com/mda-pi6scbgcwrd7r2zr/sc/cae_h264/1694210199261123829/mda-pi6scbgcwrd7r2zr.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "迟来的心动",
+    "url": "https://vd3.bdstatic.com/mda-pi5r0s19mnefdk88/sc/cae_h264/1694074495316287456/mda-pi5r0s19mnefdk88.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "狂飙风暴(88集)",
+    "url": "https://vd4.bdstatic.com/mda-pe9mfch4kg5gyf3s/sc/cae_h264/1683788994589438440/mda-pe9mfch4kg5gyf3s.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "赘婿归来(101集)",
+    "url": "https://vd3.bdstatic.com/mda-pevb0xbdxkqavidi/720p/h264/1685433516028971486/mda-pevb0xbdxkqavidi.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "重生到卖女儿那天",
+    "url": "https://vd4.bdstatic.com/mda-pd58y1bca4eqwdy1/sc/cae_h264/1680765030478096611/mda-pd58y1bca4eqwdy1.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "女老板的反击(100集)",
+    "url": "https://vd2.bdstatic.com/mda-pd63rfuh803uepji/720p/h264/1680837193888969534/mda-pd63rfuh803uepji.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "天骄医婿(102集)",
+    "url": "https://vd4.bdstatic.com/mda-pe7qsxras8c7mpx0/sc/cae_h264/1683613152590699530/mda-pe7qsxras8c7mpx0.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "霸爱为奴(100集)",
+    "url": "https://vd4.bdstatic.com/mda-pe89k65is9xdwqen/sc/cae_h264/1683667911711262079/mda-pe89k65is9xdwqen.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "都市逍遥神医(93集)",
+    "url": "https://vd4.bdstatic.com/mda-pe9f7u2qj8qi7r04/720p/h264/1683716481871424650/mda-pe9f7u2qj8qi7r04.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "桃运无双(105集)",
+    "url": "https://vd3.bdstatic.com/mda-pefd0weush6t8bnx/sc/cae_h264/1684372449915872808/mda-pefd0weush6t8bnx.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "双面狂少(83集)",
+    "url": "https://vd3.bdstatic.com/mda-pefcbtfwri86zgq2/sc/cae_h264/1684371888342144388/mda-pefcbtfwri86zgq2.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "圣王(100集)",
+    "url": "https://vd3.bdstatic.com/mda-peeuh83guh46806g/sc/cae_h264/1684290562908896240/mda-peeuh83guh46806g.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "偏执总裁的追妻路(93集)",
+    "url": "https://vd3.bdstatic.com/mda-peesbtb1ji4i07gy/sc/cae_h264/1684280053431635965/mda-peesbtb1ji4i07gy.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "美女总裁回乡过年(97集)",
+    "url": "https://vd3.bdstatic.com/mda-pedtu8rsvhbj5pdx/sc/cae_h264/1684177990536629531/mda-pedtu8rsvhbj5pdx.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "天龙战神(94集)",
+    "url": "https://vd3.bdstatic.com/mda-pefi3w616b8ujr88/720p/h264/1684243271973602840/mda-pefi3w616b8ujr88.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "仙武帝尊(78集)",
+    "url": "https://vd3.bdstatic.com/mda-pejcehn295ndg53i/720p/h264/1684573445328231835/mda-pejcehn295ndg53i.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "无尽轮回游戏(90集)",
+    "url": "https://vd3.bdstatic.com/mda-pejauu70iv7rhhim/sc/cae_h264/1684756063120101443/mda-pejauu70iv7rhhim.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "五万存款当首富(98集)",
+    "url": "https://vd3.bdstatic.com/mda-peitxirv8yxvmu8y/sc/cae_h264/1684702979466568288/mda-peitxirv8yxvmu8y.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "我在会所当赘婿(96集)",
+    "url": "https://vd3.bdstatic.com/mda-peir5pkh2d6rir68/sc/cae_h264/1684702706339253199/mda-peir5pkh2d6rir68.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "天才萌宝傲娇妻",
+    "url": "https://vd3.bdstatic.com/mda-pg54prq7iief96za/cae_h264/1688647056830051477/mda-pg54prq7iief96za.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "本宫要你好看",
+    "url": "https://vd3.bdstatic.com/mda-pg54pjtymbbskr6x/360p/h264/1688615253650776568/mda-pg54pjtymbbskr6x.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "逍遥阎君",
+    "url": "https://vd3.bdstatic.com/mda-pg54ph80hs9v9urb/360p/h264/1688615178175086103/mda-pg54ph80hs9v9urb.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "短劇系列",
+    "logo": "",
+    "name": "总裁夫人竟是全能大佬",
+    "url": "https://vd3.bdstatic.com/mda-pg54p6y22e6qpgve/cae_h264/1688645365941237291/mda-pg54p6y22e6qpgve.mp4",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "航拍中國",
+    "logo": "",
+    "name": "航拍中国新疆",
+    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/3ebb32c9a2474758b86d8a98f433c3b3/1200.m3u8",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "航拍中國",
+    "logo": "",
+    "name": "航拍中国黑龙江",
+    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/50eb00bbc2e445a18082378a302e93a7/1200.m3u8",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "航拍中國",
+    "logo": "",
+    "name": "航拍中国陕西",
+    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/947280ca50144f0c94763ea3d1ec51cc/1200.m3u8",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "航拍中國",
+    "logo": "",
+    "name": "航拍中国江西",
+    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/d53b2a618894453a9144fac9b3a1cd2a/1200.m3u8",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "航拍中國",
+    "logo": "",
+    "name": "航拍中国上海",
+    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/03395aaae70348a2a80554464bad67f3/1200.m3u8",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "航拍中國",
+    "logo": "",
+    "name": "航拍中国四川",
+    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/f22f133aab0b40129360c0c6d6ff0d2d/1200.m3u8",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "航拍中國",
+    "logo": "",
+    "name": "航拍中国浙江",
+    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/c40caee6399e45daa7676b9a5e4116d5/1200.m3u8",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "航拍中國",
+    "logo": "",
+    "name": "航拍中国甘肃",
+    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/4b79a3079e6f41fe98735763fa200101/1200.m3u8",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "航拍中國",
+    "logo": "",
+    "name": "航拍中国广东",
+    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/32074e14c72f449f9c77e247cc886ecc/1200.m3u8",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "航拍中國",
+    "logo": "",
+    "name": "航拍中国内蒙古",
+    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/4c76529c9c434b38a9047daa000a7b90/1200.m3u8",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "航拍中國",
+    "logo": "",
+    "name": "航拍中国福建",
+    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/be153a817c2e4b1181183d7fd8879e92/1200.m3u8",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "航拍中國",
+    "logo": "",
+    "name": "航拍中国江苏",
+    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/64c2db4bb8fc4e0d9b41506556a718cd/1200.m3u8",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "航拍中國",
+    "logo": "",
+    "name": "航拍中国云南",
+    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/dc534f3d3730442a8b50334424ec2c78/1200.m3u8",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "航拍中國",
+    "logo": "",
+    "name": "航拍中国安徽",
+    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/67c4d1c8265b45898a455f4dbaf17680/1200.m3u8",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "航拍中國",
+    "logo": "",
+    "name": "航拍中国贵州",
+    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/73c437874a0c447dbfe6d7467d4a6e64/1200.m3u8",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "航拍中國",
+    "logo": "",
+    "name": "航拍中国山东",
+    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/0263fc1d530d4b25bbc9e0ede600c7e4/1200.m3u8",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "航拍中國",
+    "logo": "",
+    "name": "航拍中国天律",
+    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/5f03d9f1684241f696b25a19ffc44145/1200.m3u8",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "航拍中國",
+    "logo": "",
+    "name": "航拍中国山西",
+    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/4c0d9387b7514640bc9fceee79257be4/1200.m3u8",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "航拍中國",
+    "logo": "",
+    "name": "航拍中国吉林",
+    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/ad1e94a68cb440fd98317cc3aa7f4f31/1200.m3u8",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "航拍中國",
+    "logo": "",
+    "name": "航拍中国湖南",
+    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/18a8a559464448dbaf60d33913e09aea/1200.m3u8",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "航拍中國",
+    "logo": "",
+    "name": "航拍中国宁夏",
+    "url": "https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/163c971a8ec44f0ba5dd1dc3ddffb8d7/1200.m3u8",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "超清頻道",
     "logo": "https://static.188766.xyz/logo/fanmingming/live/tv/苏州4K.png",
     "name": "苏州4K",
     "url": "https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8",
-    "https_ok": true
+    "https_ok": true,
+    "proxy": false
   },
   {
-    "group": "超清频道",
+    "group": "超清頻道",
     "logo": "https://static.188766.xyz/logo/sparkssssssssss/epg/logo/纯享4K.png",
     "name": "河北4K",
     "url": "https://event.pull.hebtv.com:443/live/live101.m3u8",
-    "https_ok": true
+    "https_ok": true,
+    "proxy": false
   },
   {
-    "group": "地方频道",
-    "logo": "https://static.188766.xyz/logo/fanmingming/live/tv/浙江新闻.png",
-    "name": "浙江新闻",
-    "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
-    "https_ok": true
-  },
-  {
-    "group": "地方频道",
+    "group": "地方頻道",
     "logo": "https://static.188766.xyz/logo/fanmingming/live/tv/浙江少儿.png",
     "name": "浙江少儿",
     "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
-    "https_ok": true
+    "https_ok": true,
+    "proxy": false
   },
   {
-    "group": "地方频道",
+    "group": "地方頻道",
     "logo": "https://static.188766.xyz/logo/fanmingming/live/tv/浙江教科影视.png",
     "name": "浙江教科",
     "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
-    "https_ok": true
+    "https_ok": true,
+    "proxy": false
   },
   {
-    "group": "地方频道",
+    "group": "地方頻道",
     "logo": "https://static.188766.xyz/logo/fanmingming/live/tv/之江纪录.png",
     "name": "之江纪录",
     "url": "https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8",
-    "https_ok": true
+    "https_ok": true,
+    "proxy": false
   },
   {
-    "group": "地方频道",
+    "group": "地方頻道",
     "logo": "https://static.188766.xyz/logo/fanmingming/live/tv/浙江民生休闲.png",
     "name": "浙江民生",
     "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
-    "https_ok": true
+    "https_ok": true,
+    "proxy": false
   },
   {
-    "group": "地方频道",
+    "group": "地方頻道",
     "logo": "https://static.188766.xyz/logo/fanmingming/live/tv/浙江经济生活.png",
     "name": "浙江经济",
     "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
-    "https_ok": true
+    "https_ok": true,
+    "proxy": false
   },
   {
-    "group": "地方频道",
+    "group": "地方頻道",
     "logo": "https://static.188766.xyz/logo/fanmingming/live/tv/钱江都市.png",
     "name": "浙江钱江",
     "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8",
-    "https_ok": true
+    "https_ok": true,
+    "proxy": false
   }
 ]
