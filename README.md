@@ -5,11 +5,11 @@
 ## XPTV 線上訂閱連結（Raw）
 
 ### 點播源（VOD）
-- **一般影視／動漫／短劇（84 個可用源）**：
+- **一般影視／動漫／短劇（82 個可用源）**：
   ```
   https://raw.githubusercontent.com/fantasy013/York_vod/main/xptv_vod_general.json
   ```
-- **成人源獨立版（24 個可用源）**：
+- **成人源獨立版（25 個可用源）**：
   ```
   https://raw.githubusercontent.com/fantasy013/York_vod/main/xptv_vod_adult.json
   ```
