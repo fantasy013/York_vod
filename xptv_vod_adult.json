@@ -2,7 +2,7 @@
   "sites": [
     {
       "key": "155专场",
-      "name": "155专场",
+      "name": "[12/31更新] 155专场",
       "type": 1,
       "api": "https://155api.com/api.php/provide/vod/",
       "searchable": 1,
