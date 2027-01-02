@@ -112,6 +112,22 @@
     "proxy": false
   },
   {
+    "group": "台灣頻道",
+    "logo": "",
+    "name": "佛衛慈悲台",
+    "url": "https://btsw-ott2b.cdn.hinet.net/live_bts/btsw01/chunklist.m3u8",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
+    "group": "台灣頻道",
+    "logo": "",
+    "name": "唯心電視",
+    "url": "https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8",
+    "https_ok": true,
+    "proxy": false
+  },
+  {
     "group": "港澳頻道",
     "logo": "",
     "name": "TVB 翡翠台",
