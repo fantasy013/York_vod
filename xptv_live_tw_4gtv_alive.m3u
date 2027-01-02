@@ -1,189 +1,439 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/GINXEsportsTV.png" group-title="体育",GINXEsportsTV
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv053
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/博斯无限1.png" group-title="体育",博斯无限1
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn10
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/博斯无限2.png" group-title="体育",博斯无限2
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn13
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/博斯网球1.png" group-title="体育",博斯网球1
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn09
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/博斯运动1.png" group-title="体育",博斯运动1
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn07
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/博斯运动2.png" group-title="体育",博斯运动2
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn08
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/博斯高球1.png" group-title="体育",博斯高球1
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn05
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/博斯高球2.png" group-title="体育",博斯高球2
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn06
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/博斯魅力.png" group-title="体育",博斯魅力
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn04
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/时尚运动X.png" group-title="体育",时尚运动X
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv014
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/智林体育台.png" group-title="体育",智林体育台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv101
-#EXTINF:-1 group-title="台灣頻道",CCTV4-中央衛視
-http://123.51.231.132:8569/http/192.168.1.9:8078/hls/42/80/cctv4.m3u8
-#EXTINF:-1 group-title="台灣頻道",中天娛樂台
-http://61.221.215.25:8800/hls/47/index.m3u8
-#EXTINF:-1 group-title="台灣頻道",中視
-http://211.23.95.147:18881/live/dtv1_h265.ts
-#EXTINF:-1 group-title="台灣頻道",中視經典
-http://211.23.95.147:18881/live/dtv3_h265.ts
-#EXTINF:-1 group-title="台灣頻道",中視菁采
-http://211.23.95.147:18881/live/dtv4_h265.ts
-#EXTINF:-1 group-title="台灣頻道",人間衛視
-https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
-#EXTINF:-1 group-title="台灣頻道",人間衛視
-http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8
-#EXTINF:-1 group-title="台灣頻道",公視
-http://211.23.95.147:18881/live/dtv5_h265.ts
-#EXTINF:-1 group-title="台灣頻道",公視台語台
-http://211.23.95.147:18881/live/dtv6_h265.ts
-#EXTINF:-1 group-title="台灣頻道",台視
-http://211.23.95.147:18881/live/dtv14_h265.ts
-#EXTINF:-1 group-title="台灣頻道",國會頻道1台
-http://61.58.60.230:9319/live/123.m3u8
-#EXTINF:-1 group-title="台灣頻道",國會頻道2台
-http://61.58.60.230:9319/live/124.m3u8
-#EXTINF:-1 group-title="台灣頻道",民視
-http://211.23.95.147:18881/live/dtv7_h265.ts
-#EXTINF:-1 group-title="台灣頻道",民視台灣台
-http://211.23.95.147:18881/live/dtv10_h265.ts
-#EXTINF:-1 group-title="台灣頻道",民視第一台
-http://211.23.95.147:18881/live/dtv8_h265.ts
-#EXTINF:-1 group-title="台灣頻道",緯來精采台
-http://61.221.215.25:8800/hls/48/index.m3u8
-#EXTINF:-1 group-title="台灣頻道",超視HD
-http://123.51.231.132:8525/http/192.168.1.9:8081/hls/64/806/ch14.m3u8
-#EXTINF:-1 group-title="台灣頻道",鳯凰衛視資訊
-http://123.51.231.132:8576/http/192.168.1.9:8078/hls/20/80/phoenixif.m3u8
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/靖天卡通台.png" group-title="少儿",靖天卡通台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv044
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/靖洋卡通台.png" group-title="少儿",靖洋卡通台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv057
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/龙华卡通台.png" group-title="少儿",龙华卡通台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn01
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/中视经典台.png" group-title="戏剧",中视经典台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv080
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/公视戏剧.png" group-title="戏剧",公视戏剧
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv042
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/台湾戏剧台.png" group-title="戏剧",台湾戏剧台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn22
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/靖天戏剧台.png" group-title="戏剧",靖天戏剧台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv058
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/靖洋戏剧台.png" group-title="戏剧",靖洋戏剧台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv045
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/龙华偶像台.png" group-title="戏剧",龙华偶像台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn12
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/龙华戏剧台.png" group-title="戏剧",龙华戏剧台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn18
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/龙华日韩台.png" group-title="戏剧",龙华日韩台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn11
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/龙华经典台.png" group-title="戏剧",龙华经典台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn21
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/Smart知识台.png" group-title="教育",Smart知识台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn19
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/东森新闻台.png" group-title="新闻",东森新闻台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv152
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/中天新闻.png" group-title="新闻",中天新闻
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv009
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/中视新闻台.png" group-title="新闻",中视新闻台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv074
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/华视新闻.png" group-title="新闻",华视新闻
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv052
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/台视新闻台.png" group-title="新闻",台视新闻台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv051
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/寰宇新闻台.png" group-title="新闻",寰宇新闻台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn14
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/寰宇新闻台湾台.png" group-title="新闻",寰宇新闻台湾台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv156
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/民视新闻台.png" group-title="新闻",民视新闻台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-ftv13
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/镜电视新闻台.png" group-title="新闻",镜电视新闻台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv075
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/非凡新闻.png" group-title="新闻",非凡新闻
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv010
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/亚洲旅游台.png" group-title="旅游",亚洲旅游台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv076
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/民视旅游台.png" group-title="旅游",民视旅游台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-ftv07
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/amc电影台.png" group-title="电影",amc电影台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv017
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/影迷数位电影台.png" group-title="电影",影迷数位电影台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv011
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/民视影剧台.png" group-title="电影",民视影剧台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-ftv09
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/采昌影剧台.png" group-title="电影",采昌影剧台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv049
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/靖天映画.png" group-title="电影",靖天映画
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv055
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/靖天电影台.png" group-title="电影",靖天电影台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv061
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/龙华洋片台.png" group-title="电影",龙华洋片台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn02
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/龙华电影台.png" group-title="电影",龙华电影台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn03
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/Globetrotter.png" group-title="纪录",Globetrotter
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv016
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/视纳华仁纪实.png" group-title="纪录",视纳华仁纪实
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv013
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/达文西频道.png" group-title="纪录",达文西频道
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv018
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/ARIRANG.png" group-title="综合",ARIRANG
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv079
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/ELTV生活英语台.png" group-title="综合",ELTV生活英语台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn20
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/中天亚洲.png" group-title="综合",中天亚洲
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv109
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/中视.png" group-title="综合",中视
+#EXTINF:-1 group-title="台灣無線",中視
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv040/index.m3u8
+#EXTINF:-1 group-title="台灣無線",中視
+http://37.27.111.214:8080/live/7/hls.m3u8
+#EXTINF:-1 group-title="台灣無線",中視菁采台
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv064/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/中视.png" group-title="台灣無線",中视
 http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv040
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/华视.png" group-title="综合",华视
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv041
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/台视.png" group-title="综合",台视
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv066
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/国会频道1.png" group-title="综合",国会频道1
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv084
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/国会频道2.png" group-title="综合",国会频道2
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv085
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/好消息1.png" group-title="综合",好消息1
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-ftv16
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/好消息2.png" group-title="综合",好消息2
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-ftv17
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/客家电视台.png" group-title="综合",客家电视台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv043
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/民视.png" group-title="综合",民视
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv002
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/民视.png" group-title="综合",民视
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv155
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/民视台湾台.png" group-title="综合",民视台湾台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv001
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/民视第一台.png" group-title="综合",民视第一台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv003
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/靖天综合台.png" group-title="综合",靖天综合台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv046
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/靖天资讯台.png" group-title="综合",靖天资讯台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv065
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/ELTV娱乐.png" group-title="综艺",ELTV娱乐
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv070
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/中视菁采台.png" group-title="综艺",中视菁采台
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/中视菁采台.png" group-title="台灣無線",中视菁采台
 http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv064
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/八大精彩.png" group-title="综艺",八大精彩
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv034
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/八大综艺.png" group-title="综艺",八大综艺
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv039
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/民视综艺台.png" group-title="综艺",民视综艺台
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/华视.png" group-title="台灣無線",华视
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv041
+#EXTINF:-1 group-title="台灣無線",台視HD
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv066/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/台视.png" group-title="台灣無線",台视
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv066
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/国会频道1.png" group-title="台灣無線",国会频道1
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv084
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/国会频道2.png" group-title="台灣無線",国会频道2
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv085
+#EXTINF:-1 group-title="台灣無線",國會1
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv084/index.m3u8
+#EXTINF:-1 group-title="台灣無線",國會2
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv085/index.m3u8
+#EXTINF:-1 group-title="台灣無線",國會頻道1台
+http://61.58.60.230:9319/live/123.m3u8
+#EXTINF:-1 group-title="台灣無線",國會頻道2台
+http://61.58.60.230:9319/live/124.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/客家电视台.png" group-title="台灣無線",客家电视台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv043
+#EXTINF:-1 group-title="台灣無線",民視
+http://37.27.111.214:8080/live/6/hls.m3u8
+#EXTINF:-1 group-title="台灣無線",民視台灣
+http://37.27.111.214:8080/live/5/hls.m3u8
+#EXTINF:-1 group-title="台灣無線",民視台灣台
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv001/index.m3u8
+#EXTINF:-1 group-title="台灣無線",民視第一台
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv003/index.m3u8
+#EXTINF:-1 group-title="台灣無線",民視第壹
+http://37.27.111.214:8080/live/4/hls.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/民视.png" group-title="台灣無線",民视
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv002
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/民视.png" group-title="台灣無線",民视
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv155
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/民视台湾台.png" group-title="台灣無線",民视台湾台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv001
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/民视第一台.png" group-title="台灣無線",民视第一台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv003
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/民视综艺台.png" group-title="台灣無線",民视综艺台
 http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv004
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/猪哥亮歌厅秀.png" group-title="综艺",猪哥亮歌厅秀
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv006
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/靖天欢乐台.png" group-title="综艺",靖天欢乐台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv054
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/靖天育乐台.png" group-title="综艺",靖天育乐台
-http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv062
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/东森财经新闻台.png" group-title="财经",东森财经新闻台
+#EXTINF:-1 group-title="台灣無線",華視
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv041/index.m3u8
+#EXTINF:-1 group-title="新聞財經",CTS華視新聞资讯
+http://220.135.64.124:5050/of-4gtv-4gtv052/index.m3u8?proxy=true
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/东森新闻台.png" group-title="新聞財經",东森新闻台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv152
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/东森财经新闻台.png" group-title="新聞財經",东森财经新闻台
 http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv153
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/台视财经台.png" group-title="财经",台视财经台
+#EXTINF:-1 group-title="新聞財經",中天新聞
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv009/index.m3u8
+#EXTINF:-1 group-title="新聞財經",中天新聞
+http://free.cnlive.club/channel/41d8a09d/index.m3u8?q=1760217407316
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/中天新闻.png" group-title="新聞財經",中天新闻
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv009
+#EXTINF:-1 group-title="新聞財經",中視新聞HD
+http://220.135.64.124:5050/of-4gtv-4gtv074/index.m3u8?proxy=true
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/中视新闻台.png" group-title="新聞財經",中视新闻台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv074
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/华视新闻.png" group-title="新聞財經",华视新闻
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv052
+#EXTINF:-1 group-title="新聞財經",台視新聞
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv051/index.m3u8
+#EXTINF:-1 group-title="新聞財經",台視新聞
+http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8
+#EXTINF:-1 group-title="新聞財經",台視新聞
+http://38.64.72.148:80/hls/modn/list/4013/chunklist0.m3u8
+#EXTINF:-1 group-title="新聞財經",台視新聞
+http://38.64.72.148:80/hls/modn/list/4013/chunklist0.m3u8?blog.ntnas.top
+#EXTINF:-1 group-title="新聞財經",台視新聞 HD
+http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
+#EXTINF:-1 group-title="新聞財經",台視新聞 HD
+http://38.64.72.148/hls/modn/list/4013/playlist.m3u8
+#EXTINF:-1 group-title="新聞財經",台視新聞 HD
+http://38.64.72.148/hls/modn/list/4013/chunklist0.m3u8
+#EXTINF:-1 group-title="新聞財經",台視財經台
+http://live1.robyang.dpdns.org:50010/4gtv-4gtv056/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/台视新闻台.png" group-title="新聞財經",台视新闻台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv051
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/台视财经台.png" group-title="新聞財經",台视财经台
 http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv056
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/第1商业台.png" group-title="财经",第1商业台
+#EXTINF:-1 group-title="新聞財經",寰宇新聞
+http://live1.robyang.dpdns.org:50010/li-litv-longturn14/index.m3u8
+#EXTINF:-1 group-title="新聞財經",寰宇新聞台灣
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv156/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/寰宇新闻台.png" group-title="新聞財經",寰宇新闻台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn14
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/寰宇新闻台湾台.png" group-title="新聞財經",寰宇新闻台湾台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv156
+#EXTINF:-1 group-title="新聞財經",寰宇財經
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv158/index.m3u8
+#EXTINF:-1 group-title="新聞財經",東森新聞
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv152/index.m3u8
+#EXTINF:-1 group-title="新聞財經",東森新聞台HD
+http://free.cnlive.club/channel/n88aa83/index.m3u8?q=1760217407316
+#EXTINF:-1 group-title="新聞財經",東森財經新聞
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv153/index.m3u8
+#EXTINF:-1 group-title="新聞財經",民視新聞
+http://live1.robyang.dpdns.org:50010/li-litv-ftv13/index.m3u8
+#EXTINF:-1 group-title="新聞財經",民視新聞
+http://38.64.72.148:80/hls/modn/list/4012/chunklist0.m3u8
+#EXTINF:-1 group-title="新聞財經",民視新聞
+http://38.64.72.148:80/hls/modn/list/4012/chunklist0.m3u8?blog.ntnas.top
+#EXTINF:-1 group-title="新聞財經",民視新聞
+http://38.64.72.148:80/hls/modn/list/4012/chunklist1.m3u8?blog.ntnas.top
+#EXTINF:-1 group-title="新聞財經",民視新聞
+http://38.64.72.148:80/hls/modn/list/4012/chunklist1.m3u8
+#EXTINF:-1 group-title="新聞財經",民視新聞 HD
+http://38.64.72.148/hls/modn/list/4012/playlist.m3u8
+#EXTINF:-1 group-title="新聞財經",民視新聞 HD
+http://38.64.72.148/hls/modn/list/4012/chunklist0.m3u8
+#EXTINF:-1 group-title="新聞財經",民視新聞 HD
+http://38.64.72.148/hls/modn/list/4012/chunklist1.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/民视新闻台.png" group-title="新聞財經",民视新闻台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-ftv13
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/第1商业台.png" group-title="新聞財經",第1商业台
 http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv104
-#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/非凡商业.png" group-title="财经",非凡商业
+#EXTINF:-1 group-title="新聞財經",第1商業台
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv104/index.m3u8
+#EXTINF:-1 group-title="新聞財經",鏡電視新聞
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv075/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/镜电视新闻台.png" group-title="新聞財經",镜电视新闻台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv075
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/非凡商业.png" group-title="新聞財經",非凡商业
 http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv048
+#EXTINF:-1 group-title="新聞財經",非凡商業
+http://live1.robyang.dpdns.org:50010/4gtv-4gtv048/index.m3u8
+#EXTINF:-1 group-title="新聞財經",非凡新聞
+http://live1.robyang.dpdns.org:50010/4gtv-4gtv010/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/非凡新闻.png" group-title="新聞財經",非凡新闻
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv010
+#EXTINF:-1 group-title="綜合娛樂",CCTV4-中央衛視
+http://123.51.231.132:8569/http/192.168.1.9:8078/hls/42/80/cctv4.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/ELTV娱乐.png" group-title="綜合娛樂",ELTV娱乐
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv070
+#EXTINF:-1 group-title="綜合娛樂",ELTV生活英語台
+http://live1.robyang.dpdns.org:50010/li-litv-longturn20/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/ELTV生活英语台.png" group-title="綜合娛樂",ELTV生活英语台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn20
+#EXTINF:-1 group-title="綜合娛樂",TRACE Sport Stars
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv077/index.m3u8
+#EXTINF:-1 group-title="綜合娛樂",东森幼幼台
+https://live.catvod.com/live.php?id=yoyo_twn
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/中天亚洲.png" group-title="綜合娛樂",中天亚洲
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv109
+#EXTINF:-1 group-title="綜合娛樂",中天亞洲台
+http://live1.robyang.dpdns.org:50010/4gtv-4gtv109/index.m3u8
+#EXTINF:-1 group-title="綜合娛樂",中天娛樂台
+http://61.221.215.25:8800/hls/47/index.m3u8
+#EXTINF:-1 group-title="綜合娛樂",八大第一
+http://61.221.215.25:8800/hls/55/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/八大精彩.png" group-title="綜合娛樂",八大精彩
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv034
+#EXTINF:-1 group-title="綜合娛樂",八大综合
+http://61.221.215.25:8800/hls/56/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/八大综艺.png" group-title="綜合娛樂",八大综艺
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv039
+#EXTINF:-1 group-title="綜合娛樂",台灣蕃薯台
+https://epg.pw/stream/51cb56342f39e6110b315b4d3c3391ef7b96e4b8cb91bd1e0670393a6da2755f.m3u8
+#EXTINF:-1 group-title="綜合娛樂",東森美洲
+http://38.64.72.148:80/hls/modn/list/2026/chunklist1.m3u8
+#EXTINF:-1 group-title="綜合娛樂",東森美洲
+http://38.64.72.148:80/hls/modn/list/2026/chunklist0.m3u8
+#EXTINF:-1 group-title="綜合娛樂",東森美洲
+http://38.64.72.148/hls/modn/list/2015/chunklist0.m3u8
+#EXTINF:-1 group-title="綜合娛樂",東森美洲
+http://38.64.72.148/hls/modn/list/2016/chunklist0.m3u8
+#EXTINF:-1 group-title="綜合娛樂",東森美洲2
+http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8
+#EXTINF:-1 group-title="綜合娛樂",東森美洲2
+http://38.64.72.148:80/hls/modn/list/2015/chunklist1.m3u8
+#EXTINF:-1 group-title="綜合娛樂",東森超視
+https://vip.ffzy-play7.com/20221129/7696_58fbd289/index.m3u8
+#EXTINF:-1 group-title="綜合娛樂",東森超視
+http://38.64.72.148:80/hls/modn/list/2013/chunklist0.m3u8
+#EXTINF:-1 group-title="綜合娛樂",東森超視
+http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8?
+#EXTINF:-1 group-title="綜合娛樂",東森超視34.5
+http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/猪哥亮歌厅秀.png" group-title="綜合娛樂",猪哥亮歌厅秀
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv006
+#EXTINF:-1 group-title="綜合娛樂",緯來精采
+http://61.221.215.25:8800/hls/48/index.m3u8?txiptv&playlive
+#EXTINF:-1 group-title="綜合娛樂",緯來精采台
+http://61.221.215.25:8800/hls/48/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/靖天欢乐台.png" group-title="綜合娛樂",靖天欢乐台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv054
+#EXTINF:-1 group-title="綜合娛樂",靖天歡樂
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv054/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/靖天综合台.png" group-title="綜合娛樂",靖天综合台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv046
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/靖天育乐台.png" group-title="綜合娛樂",靖天育乐台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv062
+#EXTINF:-1 group-title="綜合娛樂",靖天育樂
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv062/index.m3u8
+#EXTINF:-1 group-title="綜合娛樂",靖天資訊
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv065/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/靖天资讯台.png" group-title="綜合娛樂",靖天资讯台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv065
+#EXTINF:-1 group-title="綜合娛樂",鳯凰衛視資訊
+http://123.51.231.132:8576/http/192.168.1.9:8078/hls/20/80/phoenixif.m3u8
+#EXTINF:-1 group-title="電影戲劇",AMC
+http://cdnua03.hls.tv/524/hls/bce039e22cfeb8b5e1acfe0b5037ce48/4248/stream.m3u8
+#EXTINF:-1 group-title="電影戲劇",AMC电影台
+http://61.221.215.25:8800/hls/43/index.m3u8
+#EXTINF:-1 group-title="電影戲劇",AMC电影台
+https://live.catvod.com/live.php?id=starmoviesgold_twn
+#EXTINF:-1 group-title="電影戲劇",HBO signature
+https://d1k6kax80wecy5.cloudfront.net/RLnAKY/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/amc电影台.png" group-title="電影戲劇",amc电影台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv017
+#EXTINF:-1 group-title="電影戲劇",三立戲劇
+http://61.221.215.25:8800/hls/41/index.m3u8?txiptv&playlive
+#EXTINF:-1 group-title="電影戲劇",中視經典台
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv080/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/中视经典台.png" group-title="電影戲劇",中视经典台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv080
+#EXTINF:-1 group-title="電影戲劇",八大戏剧
+http://61.221.215.25:8800/hls/41/index.m3u8
+#EXTINF:-1 group-title="電影戲劇",八大戏剧
+http://61.221.215.25:8800/hls/39/index.m3u8
+#EXTINF:-1 group-title="電影戲劇",公視戲劇
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv042/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/公视戏剧.png" group-title="電影戲劇",公视戏剧
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv042
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/台湾戏剧台.png" group-title="電影戲劇",台湾戏剧台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn22
+#EXTINF:-1 group-title="電影戲劇",台灣戲劇台
+http://live1.robyang.dpdns.org:50010/li-litv-longturn22/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/影迷数位电影台.png" group-title="電影戲劇",影迷数位电影台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv011
+#EXTINF:-1 group-title="電影戲劇",影迷數位紀實台
+http://live1.robyang.dpdns.org:50010/li-litv-ftv15/index.m3u8
+#EXTINF:-1 group-title="電影戲劇",影迷數位電影台
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv011/index.m3u8
+#EXTINF:-1 group-title="電影戲劇",民視影劇
+http://live1.robyang.dpdns.org:50010/li-litv-ftv09/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/民视影剧台.png" group-title="電影戲劇",民视影剧台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-ftv09
+#EXTINF:-1 group-title="電影戲劇",緯來電影HD
+https://live.catvod.com/live.php?id=videolandmovie
+#EXTINF:-1 group-title="電影戲劇",美亞C+
+http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/03.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/采昌影剧台.png" group-title="電影戲劇",采昌影剧台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv049
+#EXTINF:-1 group-title="電影戲劇",采昌影劇
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv049/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/靖天戏剧台.png" group-title="電影戲劇",靖天戏剧台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv058
+#EXTINF:-1 group-title="電影戲劇",靖天戲劇
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv058/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/靖天映画.png" group-title="電影戲劇",靖天映画
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv055
+#EXTINF:-1 group-title="電影戲劇",靖天映畫
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv055/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/靖天电影台.png" group-title="電影戲劇",靖天电影台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv061
+#EXTINF:-1 group-title="電影戲劇",靖天電影
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv061/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/靖洋戏剧台.png" group-title="電影戲劇",靖洋戏剧台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv045
+#EXTINF:-1 group-title="電影戲劇",靖洋戲劇
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv045/index.m3u8
+#EXTINF:-1 group-title="電影戲劇",龍華偶像
+http://live1.robyang.dpdns.org:50010/li-litv-longturn12/index.m3u8
+#EXTINF:-1 group-title="電影戲劇",龍華戲劇
+http://live1.robyang.dpdns.org:50010/li-litv-longturn18/index.m3u8
+#EXTINF:-1 group-title="電影戲劇",龍華日韓
+http://live1.robyang.dpdns.org:50010/li-litv-longturn11/index.m3u8
+#EXTINF:-1 group-title="電影戲劇",龍華洋片
+http://live1.robyang.dpdns.org:50010/li-litv-longturn02/index.m3u8
+#EXTINF:-1 group-title="電影戲劇",龍華經典
+http://live1.robyang.dpdns.org:50010/li-litv-longturn21/index.m3u8
+#EXTINF:-1 group-title="電影戲劇",龍華電影
+http://live1.robyang.dpdns.org:50010/li-litv-longturn03/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/龙华偶像台.png" group-title="電影戲劇",龙华偶像台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn12
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/龙华戏剧台.png" group-title="電影戲劇",龙华戏剧台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn18
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/龙华日韩台.png" group-title="電影戲劇",龙华日韩台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn11
+#EXTINF:-1 group-title="電影戲劇",龙华洋片
+https://live.catvod.com/iptv.php?id=lhyp01
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/龙华洋片台.png" group-title="電影戲劇",龙华洋片台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn02
+#EXTINF:-1 group-title="電影戲劇",龙华电影
+https://live.catvod.com/iptv.php?id=lhdy01
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/龙华电影台.png" group-title="電影戲劇",龙华电影台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn03
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/龙华经典台.png" group-title="電影戲劇",龙华经典台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn21
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/博斯无限1.png" group-title="體育賽事",博斯无限1
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn10
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/博斯无限2.png" group-title="體育賽事",博斯无限2
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn13
+#EXTINF:-1 group-title="體育賽事",博斯無限I
+http://live1.robyang.dpdns.org:50010/litv-longturn10/index.m3u8
+#EXTINF:-1 group-title="體育賽事",博斯無限II
+http://live1.robyang.dpdns.org:50010/litv-longturn13/index.m3u8
+#EXTINF:-1 group-title="體育賽事",博斯網球
+http://live1.robyang.dpdns.org:50010/litv-longturn09/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/博斯网球1.png" group-title="體育賽事",博斯网球1
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn09
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/博斯运动1.png" group-title="體育賽事",博斯运动1
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn07
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/博斯运动2.png" group-title="體育賽事",博斯运动2
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn08
+#EXTINF:-1 group-title="體育賽事",博斯運動I
+http://live1.robyang.dpdns.org:50010/litv-longturn07/index.m3u8
+#EXTINF:-1 group-title="體育賽事",博斯運動II
+http://live1.robyang.dpdns.org:50010/litv-longturn08/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/博斯高球1.png" group-title="體育賽事",博斯高球1
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn05
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/博斯高球2.png" group-title="體育賽事",博斯高球2
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn06
+#EXTINF:-1 group-title="體育賽事",博斯高球I
+http://live1.robyang.dpdns.org:50010/litv-longturn05/index.m3u8
+#EXTINF:-1 group-title="體育賽事",博斯高球II
+http://live1.robyang.dpdns.org:50010/litv-longturn06/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/博斯魅力.png" group-title="體育賽事",博斯魅力
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn04
+#EXTINF:-1 group-title="體育賽事",博斯魅力
+http://live1.robyang.dpdns.org:50010/litv-longturn04/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/时尚运动X.png" group-title="體育賽事",时尚运动X
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv014
+#EXTINF:-1 group-title="體育賽事",時尚運動X
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv014/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/智林体育台.png" group-title="體育賽事",智林体育台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv101
+#EXTINF:-1 group-title="體育賽事",智林體育
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv101/index.m3u8
+#EXTINF:-1 group-title="卡通親子",Animax
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs15&checkedby:iptvcat.com
+#EXTINF:-1 group-title="卡通親子",Animax
+https://d2idp3hzkhjpih.cloudfront.net/out/v1/4b85d9c2bf97413eb0c9fd875599b837/index.m3u8
+#EXTINF:-1 group-title="卡通親子",nick
+http://ott.watch/stream/D9YWLQJUKKF/220.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/达文西频道.png" group-title="卡通親子",达文西频道
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv018
+#EXTINF:-1 group-title="卡通親子",達文西
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv018/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/靖天卡通台.png" group-title="卡通親子",靖天卡通台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv044
+#EXTINF:-1 group-title="卡通親子",靖天卡通台
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv044/index.m3u8
+#EXTINF:-1 group-title="卡通親子",靖洋卡通
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv057/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/靖洋卡通台.png" group-title="卡通親子",靖洋卡通台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv057
+#EXTINF:-1 group-title="卡通親子",龍華卡通
+http://live1.robyang.dpdns.org:50010/li-litv-longturn01/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/龙华卡通台.png" group-title="卡通親子",龙华卡通台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn01
+#EXTINF:-1 group-title="紀錄知識",Discovery
+http://ott.watch/stream/E9LDH2ZCN7/146.m3u8
+#EXTINF:-1 group-title="紀錄知識",Discovery
+http://ott.watch/stream/E9LDH2ZCN7/177.m3u8
+#EXTINF:-1 group-title="紀錄知識",Discovery探索頻道
+http://61.221.215.25:8800/hls/1/index.m3u8
+#EXTINF:-1 group-title="紀錄知識",HISTORY
+http://37.27.111.214:8080/live/27/hls.m3u8
+#EXTINF:-1 group-title="紀錄知識",Smart知識台
+http://live1.robyang.dpdns.org:50010/li-litv-longturn19/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/Smart知识台.png" group-title="紀錄知識",Smart知识台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-longturn19
+#EXTINF:-1 group-title="紀錄知識",TLC
+http://ott.watch/stream/D9YWLQJUKKF/168.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/亚洲旅游台.png" group-title="紀錄知識",亚洲旅游台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv076
+#EXTINF:-1 group-title="紀錄知識",亞洲旅遊
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv076/index.m3u8
+#EXTINF:-1 group-title="紀錄知識",动物星球
+http://61.221.215.25:8800/hls/57/index.m3u8
+#EXTINF:-1 group-title="紀錄知識",動物星球
+http://61.221.215.25:8800/hls/57/index.m3u8?txiptv&playlive
+#EXTINF:-1 group-title="紀錄知識",探索亚洲
+http://61.221.215.25:8800/hls/50/index.m3u8
+#EXTINF:-1 group-title="紀錄知識",民視旅遊
+http://live1.robyang.dpdns.org:50010/li-litv-ftv07/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/民视旅游台.png" group-title="紀錄知識",民视旅游台
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-ftv07
+#EXTINF:-1 group-title="紀錄知識",視納華仁紀實
+http://live1.robyang.dpdns.org:50010/li-4gtv-4gtv013/index.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/视纳华仁纪实.png" group-title="紀錄知識",视纳华仁纪实
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=4gtv-4gtv013
+#EXTINF:-1 group-title="宗教公益",GOODTV好消息
+https://dqhxk7sbp7xog.cloudfront.net/hls-live/goodtv/_definst_/liveevent/live-ch1-2.m3u8
+#EXTINF:-1 group-title="宗教公益",人間衛視
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
+#EXTINF:-1 group-title="宗教公益",人間衛視
+http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8
+#EXTINF:-1 group-title="宗教公益",人間衛視
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
+#EXTINF:-1 group-title="宗教公益",人間衛視
+http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u
+#EXTINF:-1 group-title="宗教公益",人间卫视
+http://61.216.67.119:1935/bltvhd/bltv1/manifest.m3u8
+#EXTINF:-1 group-title="宗教公益",佛衛慈悲台
+http://btsw-ott2b.cdn.hinet.net/live_bts/btsw01/chunklist.m3u8?fbclid=IwAR0tOOH5nMOCvkCFTXbHgyO6P95nuOS3MNCfYDflXYkqsUVGfApmPOLWeR0
+#EXTINF:-1 group-title="宗教公益",唯心電視
+http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
+#EXTINF:-1 group-title="宗教公益",唯心電視
+http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/playlist.m3u8
+#EXTINF:-1 group-title="宗教公益",大愛2
+http://www.dalitv.com.tw:4568/live/dali/index.m3u8
+#EXTINF:-1 group-title="宗教公益",大愛2
+https://epg.pw/stream/5fccf4a4972d39810ed6ac299db54c1cd33cf614dc04364ed982a90592ebff1f.m3u8
+#EXTINF:-1 group-title="宗教公益",好消息
+http://live1.robyang.dpdns.org:50010/li-litv-ftv16/index.m3u8
+#EXTINF:-1 group-title="宗教公益",好消息
+http://live-350k.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch1-1.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/好消息1.png" group-title="宗教公益",好消息1
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-ftv16
+#EXTINF:-1 group-title="宗教公益",好消息1
+https://dqhxk7sbp7xog.cloudfront.net/osmflivech1.m3u8
+#EXTINF:-1 tvg-logo="https://logo.doube.eu.org/好消息2.png" group-title="宗教公益",好消息2
+http://breezy-audrie-zspace-7524863c.koyeb.app/sub?token=leifeng&id=litv-ftv17
+#EXTINF:-1 group-title="宗教公益",好消息2
+https://dqhxk7sbp7xog.cloudfront.net/osmflivech2.m3u8
+#EXTINF:-1 group-title="宗教公益",好消息2台
+http://live1.robyang.dpdns.org:50010/li-litv-ftv17/index.m3u8
+#EXTINF:-1 group-title="宗教公益",好消息2台
+http://live-350k.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch2-1.m3u8
+#EXTINF:-1 group-title="購物頻道",momo
+http://37.27.111.214:8080/live/3/hls.m3u8
+#EXTINF:-1 group-title="購物頻道",東森購物一台
+http://live1.robyang.dpdns.org:50010/4gtv-4gtv102/index.m3u8
+#EXTINF:-1 group-title="購物頻道",東森購物二台
+http://live1.robyang.dpdns.org:50010/4gtv-4gtv103/index.m3u8
